@@ -1,0 +1,25 @@
+{
+  "alerted": [
+    "🛫 رحلة جديدة: DAH6117 إلى عنابة",
+    "🛫 رحلة جديدة: DTH2203 من وهران إلى عنابة"
+  ],
+  "flights": {
+    "DAH6117": {
+      "dest": "AAE",
+      "first_seen": 1795796388,
+      "ident": "DAH6117",
+      "last_seen": 1795826118,
+      "origin": "؟",
+      "source": "opensky"
+    },
+    "DTH2203": {
+      "dest": "AAE",
+      "first_seen": 1795795774,
+      "ident": "DTH2203",
+      "last_seen": 1795826118,
+      "origin": "ORN",
+      "source": "opensky"
+    }
+  },
+  "last_run": 1795826118
+}
