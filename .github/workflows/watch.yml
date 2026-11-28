@@ -1,8 +1,13 @@
-name: Annaba flight watch
+name: Algeria airports flight watch
 
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    # Every 30 minutes. Billing honesty: GitHub bills Actions per whole
+    # minute per job (1 min minimum). A 5-minute cadence = 288 runs/day =
+    # ~8,640 min/month, far above the 2,000 free minutes. 30 minutes =
+    # 48 runs/day = ~1,440 min/month, inside the free tier.
+    # For 5-minute alerts use the Muse watch or a Cloudflare Worker.
+    - cron: "*/30 * * * *"
   workflow_dispatch:
 
 permissions:
