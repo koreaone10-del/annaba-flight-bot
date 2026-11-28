@@ -268,8 +268,10 @@ def main():
         # that already existed before the bot started.
         print(f"first run: baseline of {len(merged)} flights, no alerts sent")
         fresh = []
+    sent = 0
     for a in fresh:
-        send_whatsapp(a)
+        if send_whatsapp(a):
+            sent += 1
 
     # Prune flights not seen for 6 hours.
     known = {k: v for k, v in known.items()
@@ -278,7 +280,8 @@ def main():
     state["alerted"] = sorted(alerted)[-500:]
     state["last_run"] = now
     save_state(state)
-    print(f"done: {len(merged)} flights merged, {len(fresh)} alerts sent")
+    print(f"done: {len(merged)} flights merged, {sent} alerts actually "
+          f"sent ({len(fresh)} prepared)")
 
 
 if __name__ == "__main__":
