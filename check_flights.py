@@ -147,6 +147,8 @@ def opensky_flights(icao):
                     "ident": ident,
                     "origin": icao_to_iata(f.get("estDepartureAirport")),
                     "dest": icao_to_iata(f.get("estArrivalAirport")),
+                    "first_seen": f.get("firstSeen"),
+                    "last_seen": f.get("lastSeen"),
                     "source": "opensky",
                 })
         except Exception as e:
@@ -225,26 +227,39 @@ def save_state(state):
 
 
 def send_whatsapp(text):
-    """GREEN-API (primary) or CallMeBot (fallback)."""
+    """GREEN-API (primary) or CallMeBot (fallback).
+
+    Sends to the owner's DM (GREEN_API_PHONE) AND to the group
+    (GREEN_API_GROUP_ID, a chatId ending in @g.us) when set.
+    """
     gid = os.environ.get("GREEN_API_ID_INSTANCE", "")
     gtoken = os.environ.get("GREEN_API_TOKEN", "")
     gphone = os.environ.get("GREEN_API_PHONE", "")
-    if gid and gtoken and gphone:
-        url = (f"https://api.green-api.com/waInstance{gid}"
-               f"/sendMessage/{gtoken}")
-        payload = json.dumps(
-            {"chatId": f"{gphone}@c.us", "message": text}).encode("utf-8")
-        req = urllib.request.Request(
-            url, data=payload,
-            headers={"Content-Type": "application/json", **UA})
-        try:
-            print("[whatsapp green-api] sending:", text)
-            with urllib.request.urlopen(req, timeout=25) as r:
-                print(r.read().decode("utf-8", "replace")[:200])
-            return True
-        except Exception as e:
-            print(f"[whatsapp green-api] failed: {e}", file=sys.stderr)
-            return False
+    group = os.environ.get("GREEN_API_GROUP_ID", "")
+    if gid and gtoken and (gphone or group):
+        targets = []
+        if gphone:
+            targets.append(f"{gphone}@c.us")
+        if group:
+            targets.append(group)
+        ok = True
+        for chat_id in targets:
+            url = (f"https://api.green-api.com/waInstance{gid}"
+                   f"/sendMessage/{gtoken}")
+            payload = json.dumps(
+                {"chatId": chat_id, "message": text}).encode("utf-8")
+            req = urllib.request.Request(
+                url, data=payload,
+                headers={"Content-Type": "application/json", **UA})
+            try:
+                print(f"[whatsapp green-api -> {chat_id}] sending:", text)
+                with urllib.request.urlopen(req, timeout=25) as r:
+                    print(r.read().decode("utf-8", "replace")[:200])
+            except Exception as e:
+                print(f"[whatsapp green-api -> {chat_id}] failed: {e}",
+                      file=sys.stderr)
+                ok = False
+        return ok
     phone = os.environ.get("CALLMEBOT_PHONE", "")
     apikey = os.environ.get("CALLMEBOT_APIKEY", "")
     if not phone or not apikey:
@@ -297,7 +312,36 @@ def main():
             o_name, d_name = city(origin), city(dest)
             t = now_hhmm()
             if prev is None:
-                pass  # new flight: enters state silently, NO alert.
+                # NEW — but already flying: first sighting of an active
+                # flight. The takeoff happened far from this airport's
+                # live box (e.g. TMR->AAE), so the ground->air transition
+                # was never seen. Use OpenSky firstSeen as the departure
+                # signal: seen within the last 45 min = just departed.
+                fs = f.get("first_seen")
+                ls = f.get("last_seen")
+                active_now = (f.get("on_ground") is False
+                              or (ls and now - ls <= 15 * 60))
+                if (fs and now - fs <= 45 * 60 and o_name and d_name
+                        and active_now):
+                    dep_t = time.strftime(
+                        "%H:%M", time.localtime(fs))
+                    if origin == iata:
+                        alerts.append(f"إنطلاق رحلة {ident} من {o_name} "
+                                      f"إلى {d_name} على {dep_t}")
+                    elif dest == iata:
+                        alerts.append(f"الآن خروج رحلة {ident} من {o_name} "
+                                      f"إلى {d_name} على {dep_t}")
+                # NEW — but already on the ground at this airport and
+                # recently active: it just landed (ADS-B still on after
+                # touchdown). Position must be near the airport.
+                elif (f.get("on_ground") is True and dest == iata
+                        and f.get("lat") is not None
+                        and abs(f["lat"] - lat) < 0.15
+                        and abs(f["lon"] - lon) < 0.2):
+                    ls = f.get("last_seen")
+                    if ls and now - ls <= 30 * 60:
+                        alerts.append(f"وصلت رحلة {ident} إلى {aname} الآن")
+                # otherwise: new flight enters state silently, NO alert.
             elif (f.get("on_ground") is False
                     and prev.get("on_ground") is True
                     and o_name and d_name):
