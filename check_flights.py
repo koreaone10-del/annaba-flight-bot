@@ -176,19 +176,45 @@ def save_state(state):
 
 
 def send_whatsapp(text):
+    """Send via GREEN-API (primary, reliable) or CallMeBot (fallback).
+
+    GREEN-API (free Developer plan): set repo secrets
+      GREEN_API_ID_INSTANCE, GREEN_API_TOKEN, GREEN_API_PHONE
+      (phone in international format without +, e.g. 213XXXXXXXXX).
+    CallMeBot fallback: CALLMEBOT_PHONE + CALLMEBOT_APIKEY.
+    """
+    gid = os.environ.get("GREEN_API_ID_INSTANCE", "")
+    gtoken = os.environ.get("GREEN_API_TOKEN", "")
+    gphone = os.environ.get("GREEN_API_PHONE", "")
+    if gid and gtoken and gphone:
+        url = (f"https://api.green-api.com/waInstance{gid}"
+               f"/sendMessage/{gtoken}")
+        payload = json.dumps(
+            {"chatId": f"{gphone}@c.us", "message": text}).encode("utf-8")
+        req = urllib.request.Request(
+            url, data=payload,
+            headers={"Content-Type": "application/json", **UA})
+        try:
+            print("[whatsapp green-api] sending:", text)
+            with urllib.request.urlopen(req, timeout=25) as r:
+                print(r.read().decode("utf-8", "replace")[:200])
+            return True
+        except Exception as e:
+            print(f"[whatsapp green-api] failed: {e}", file=sys.stderr)
+            return False
     phone = os.environ.get("CALLMEBOT_PHONE", "")
     apikey = os.environ.get("CALLMEBOT_APIKEY", "")
     if not phone or not apikey:
-        print("[whatsapp] secrets not set — alert NOT sent:", text)
+        print("[whatsapp] no sender configured — alert NOT sent:", text)
         return False
     q = urllib.parse.urlencode({"phone": phone, "text": text, "apikey": apikey})
     url = f"https://api.callmebot.com/whatsapp.php?{q}"
     try:
-        print("[whatsapp] sending:", text)
+        print("[whatsapp callmebot] sending:", text)
         print(get_text(url, timeout=25)[:200])
         return True
     except Exception as e:
-        print(f"[whatsapp] failed: {e}", file=sys.stderr)
+        print(f"[whatsapp callmebot] failed: {e}", file=sys.stderr)
         return False
 
 
