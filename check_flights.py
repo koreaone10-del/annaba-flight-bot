@@ -7,7 +7,7 @@ Sources (best effort, merged per airport):
   1. OpenSky Network (free, no key) — live ADS-B traffic + arrivals/departures.
   2. Flightradar24 airport boards (free web pages, no login) — schedule +
      charter/cargo/ambulance flights that passenger schedules may miss.
-Alerts go to WhatsApp via GREEN-API (primary) or CallMeBot (fallback).
+Alerts go to Telegram via the Bot API (free, official).
 State lives in state.json, committed back to the repo by the workflow.
 
 Billing honesty: GitHub bills Actions per whole minute per job (1 min
@@ -226,54 +226,35 @@ def save_state(state):
         json.dump(state, f, ensure_ascii=False, indent=2, sort_keys=True)
 
 
-def send_whatsapp(text):
-    """GREEN-API (primary) or CallMeBot (fallback).
+def send_telegram(text):
+    """Telegram Bot API.
 
-    Sends to the owner's DM (GREEN_API_PHONE) AND to the group
-    (GREEN_API_GROUP_ID, a chatId ending in @g.us) when set.
+    Sends to every chat in TELEGRAM_CHAT_ID (comma-separated when more
+    than one destination, e.g. your DM plus a channel: the channel id
+    starts with -100). No phone number, no QR, no per-chat limit.
     """
-    gid = os.environ.get("GREEN_API_ID_INSTANCE", "")
-    gtoken = os.environ.get("GREEN_API_TOKEN", "")
-    gphone = os.environ.get("GREEN_API_PHONE", "")
-    group = os.environ.get("GREEN_API_GROUP_ID", "")
-    if gid and gtoken and (gphone or group):
-        targets = []
-        if gphone:
-            targets.append(f"{gphone}@c.us")
-        if group:
-            targets.append(group)
-        ok = True
-        for chat_id in targets:
-            url = (f"https://api.green-api.com/waInstance{gid}"
-                   f"/sendMessage/{gtoken}")
-            payload = json.dumps(
-                {"chatId": chat_id, "message": text}).encode("utf-8")
-            req = urllib.request.Request(
-                url, data=payload,
-                headers={"Content-Type": "application/json", **UA})
-            try:
-                print(f"[whatsapp green-api -> {chat_id}] sending:", text)
-                with urllib.request.urlopen(req, timeout=25) as r:
-                    print(r.read().decode("utf-8", "replace")[:200])
-            except Exception as e:
-                print(f"[whatsapp green-api -> {chat_id}] failed: {e}",
-                      file=sys.stderr)
-                ok = False
-        return ok
-    phone = os.environ.get("CALLMEBOT_PHONE", "")
-    apikey = os.environ.get("CALLMEBOT_APIKEY", "")
-    if not phone or not apikey:
-        print("[whatsapp] no sender configured — alert NOT sent:", text)
+    token = os.environ.get("TELEGRAM_BOT_TOKEN", "")
+    chats = os.environ.get("TELEGRAM_CHAT_ID", "")
+    if not token or not chats:
+        print("[telegram] no sender configured — alert NOT sent:", text)
         return False
-    q = urllib.parse.urlencode({"phone": phone, "text": text, "apikey": apikey})
-    url = f"https://api.callmebot.com/whatsapp.php?{q}"
-    try:
-        print("[whatsapp callmebot] sending:", text)
-        print(get_text(url, timeout=25)[:200])
-        return True
-    except Exception as e:
-        print(f"[whatsapp callmebot] failed: {e}", file=sys.stderr)
-        return False
+    ok = True
+    for chat_id in [c.strip() for c in chats.split(",") if c.strip()]:
+        url = f"https://api.telegram.org/bot{token}/sendMessage"
+        payload = json.dumps(
+            {"chat_id": chat_id, "text": text}).encode("utf-8")
+        req = urllib.request.Request(
+            url, data=payload,
+            headers={"Content-Type": "application/json", **UA})
+        try:
+            print(f"[telegram -> {chat_id}] sending:", text)
+            with urllib.request.urlopen(req, timeout=25) as r:
+                print(r.read().decode("utf-8", "replace")[:200])
+        except Exception as e:
+            print(f"[telegram -> {chat_id}] failed: {e}",
+                  file=sys.stderr)
+            ok = False
+    return ok
 
 
 def eta_minutes(lat, lon, velocity, t_lat, t_lon):
@@ -389,7 +370,7 @@ def main():
         fresh = []
     sent = 0
     for a in fresh:
-        if send_whatsapp(a):
+        if send_telegram(a):
             sent += 1
 
     state["airports"] = known_all
