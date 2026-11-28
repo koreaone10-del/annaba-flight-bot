@@ -52,22 +52,49 @@ AIRPORTS = {
 }
 
 CITIES = {
+    # Algeria
     "ALG": "الجزائر", "AAE": "عنابة", "ORN": "وهران", "TMR": "تمنراست",
-    "MRS": "مرسيليا", "ORY": "باريس أورلي", "CDG": "باريس", "LYS": "ليون",
-    "MED": "المدينة", "JED": "جدة", "IST": "إسطنبول", "CAI": "القاهرة",
-    "TUN": "تونس", "CMN": "الدار البيضاء", "MAD": "مدريد", "BCN": "برشلونة",
-    "LIL": "ليل", "TLS": "تولوز", "NTE": "نانت", "MPL": "مونبلييه",
-    "LHR": "لندن", "FRA": "فرانكفورت", "FCO": "روما", "BRU": "بروكسل",
-    "GVA": "جنيف", "ZRH": "زيورخ", "YYZ": "تورونتو", "YUL": "مونتريال",
-    "DJE": "جربة", "CZL": "قسنطينة", "BSK": "بسكرة", "ELU": "الوادي",
-    "HRM": "حاسي مسعود", "IAM": "إليزي", "TGR": "تقرت", "OGX": "ورقلة",
-    "BJA": "بجاية", "TLM": "تلمسان", "SIF": "سطيف", "GHA": "غرداية",
-    "TIN": "تندوف",
+    "CZL": "قسنطينة", "BJA": "بجاية", "TLM": "تلمسان", "SIF": "سطيف",
+    "BSK": "بسكرة", "HRM": "حاسي مسعود", "OGX": "ورقلة", "TGR": "تقرت",
+    "ELU": "الوادي", "IAM": "إليزي", "GHA": "غرداية", "TIN": "تندوف",
+    # France / Europe
+    "MRS": "مرسيليا", "ORY": "باريس", "CDG": "باريس", "LYS": "ليون",
+    "NTE": "نانت", "TLS": "تولوز", "LIL": "ليل", "MPL": "مونبلييه",
+    "BOD": "بوردو", "AJA": "أجاكسيو", "BIA": "باستيا",
+    "LHR": "لندن", "LGW": "لندن", "STN": "لندن", "MAN": "مانشستر",
+    "FRA": "فرانكفورت", "MUC": "ميونخ", "DUS": "دوسلدورف",
+    "AMS": "أمستردام", "BRU": "بروكسل", "CRL": "شارلروا",
+    "GVA": "جنيف", "ZRH": "زيورخ", "FCO": "روما", "MXP": "ميلانو",
+    "VIE": "فيينا", "LIS": "لشبونة", "OPO": "بورتو",
+    "MAD": "مدريد", "BCN": "برشلونة", "PMI": "مايوركا", "VLC": "فالنسيا",
+    "ALC": "أليكانتي", "CPH": "كوبنهاغن", "OSL": "أوسلو",
+    "ARN": "ستوكهولم", "WAW": "وارسو", "PRG": "براغ", "BUD": "بودابست",
+    "ATH": "أثينا",
+    # Turkey / Middle East
+    "IST": "إسطنبول", "SAW": "إسطنبول", "AYT": "أنطاليا", "ESB": "أنقرة",
+    "DOH": "الدوحة", "DXB": "دبي", "AUH": "أبوظبي", "RUH": "الرياض",
+    "JED": "جدة", "MED": "المدينة", "CAI": "القاهرة",
+    # Tunisia / Morocco (expansion)
+    "TUN": "تونس", "MIR": "المنستير", "DJE": "جربة", "NBE": "انفيذة",
+    "SFA": "صفاقس", "TOE": "توزر", "GAF": "قفصة", "TAB": "طبرقة",
+    "CMN": "الدار البيضاء", "RAK": "مراكش", "AGA": "أكادير",
+    "FEZ": "فاس", "TNG": "طنجة", "RBA": "الرباط", "OUD": "وجدة",
+    "NDR": "الناظور", "TTU": "تطوان", "ESU": "الصويرة",
 }
 
 
 def city(code):
-    return CITIES.get(code, code or "؟")
+    """Arabic city name for a known IATA airport code, else None."""
+    return CITIES.get(code)
+
+
+def now_hhmm():
+    import datetime
+    try:
+        tz = datetime.timezone(datetime.timedelta(hours=1))  # Africa/Algiers
+        return datetime.datetime.now(tz).strftime("%H:%M")
+    except Exception:
+        return time.strftime("%H:%M")
 
 
 def get_json(url, timeout=20):
@@ -142,7 +169,7 @@ def opensky_live(lat, lon):
             continue
         out[ident] = {
             "ident": ident,
-            "origin": (s[2] or "؟").strip(),
+            "country": (s[2] or "").strip(),  # country name, NEVER an airport
             "on_ground": bool(s[8]),
             "altitude_m": s[7],
             "lat": s[6], "lon": s[5], "velocity": s[9],
@@ -263,27 +290,30 @@ def main():
         known = known_all.setdefault(iata, {})
         for ident, f in merged.items():
             prev = known.get(ident)
-            origin = f.get("origin") or (prev or {}).get("origin") or "؟"
-            dest = f.get("dest") or (prev or {}).get("dest") or "؟"
-            tag = f"✈️ {aname}: "
+            # Only real airport codes count as origin/dest (never a country
+            # name from live traffic, never "؟"). Unknown = no alert.
+            origin = f.get("origin") or (prev or {}).get("origin")
+            dest = f.get("dest") or (prev or {}).get("dest")
+            o_name, d_name = city(origin), city(dest)
+            t = now_hhmm()
             if prev is None:
-                if f.get("source") == "fr24":
-                    alerts.append(f"{tag}رحلة جديدة على اللوحة: {ident} "
-                                  f"({f.get('board', '')} — Flightradar24)")
-                elif origin in ("؟", None) and dest in ("؟", None):
-                    pass  # live blip only: no airports known yet, keep
-                    # it in state for takeoff/ETA detection, no alert.
-                elif dest in ("؟", None):
-                    alerts.append(f"{tag}رحلة جديدة: {ident} من "
-                                  f"{city(origin)}")
-                elif origin in ("؟", None):
-                    alerts.append(f"{tag}رحلة جديدة: {ident} إلى {city(dest)}")
-                else:
-                    alerts.append(f"{tag}رحلة جديدة: {ident} من "
-                                  f"{city(origin)} إلى {city(dest)}")
-            elif f.get("on_ground") is False and prev.get("on_ground") is True:
-                alerts.append(f"{tag}خرجت الرحلة {ident} من {city(origin)} "
-                              f"إلى {city(dest)} الآن 🛫")
+                pass  # new flight: enters state silently, NO alert.
+            elif (f.get("on_ground") is False
+                    and prev.get("on_ground") is True
+                    and o_name and d_name):
+                # Takeoff. Two wordings, as the user wrote them:
+                # leaving a watched airport = "إنطلاق رحلة ..."
+                # leaving elsewhere toward a watched airport = "الآن خروج ..."
+                if origin == iata:
+                    alerts.append(f"إنطلاق رحلة {ident} من {o_name} "
+                                  f"إلى {d_name} على {t}")
+                elif dest == iata:
+                    alerts.append(f"الآن خروج رحلة {ident} من {o_name} "
+                                  f"إلى {d_name} على {t}")
+            elif (f.get("on_ground") is True
+                    and prev.get("on_ground") is False
+                    and dest == iata):
+                alerts.append(f"وصلت رحلة {ident} إلى {aname} الآن")
             known[ident] = {**f, "last_seen": now}
         # ETA alerts: airborne, low, heading for this airport.
         for ident, f in merged.items():
@@ -294,12 +324,13 @@ def main():
                 if eta is not None and eta <= 12:
                     key = f"eta10-{iata}-{ident}"
                     if key not in alerted:
-                        o = f.get("origin")
-                        frm = f" من {city(o)}" if o in CITIES else ""
-                        alerts.append(
-                            f"⏰ {aname}: بقي حوالي {max(1, round(eta))} "
-                            f"دقائق لوصول الرحلة {ident}{frm} إلى {aname}")
-                        alerted.add(key)
+                        o_name = city(f.get("origin"))
+                        if o_name:
+                            mins = max(5, round(eta / 5) * 5)
+                            alerts.append(
+                                f"بقي {mins} دقائق على وصول رحلة {ident} "
+                                f"من {o_name} إلى {aname}.")
+                            alerted.add(key)
         known_all[iata] = {k: v for k, v in known.items()
                            if now - v.get("last_seen", 0) < 6 * 3600}
 
