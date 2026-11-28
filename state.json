@@ -1,1321 +1,633 @@
 {
   "airports": {
     "AAE": {
-      "AH1156": {
-        "board": "departures",
-        "ident": "AH1156",
-        "last_seen": 1795844272,
-        "source": "fr24"
-      },
       "AH1157": {
         "board": "arrivals",
         "ident": "AH1157",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH6000": {
         "board": "arrivals",
         "ident": "AH6000",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "AH6170": {
-        "board": "arrivals",
-        "ident": "AH6170",
-        "last_seen": 1795844272,
-        "source": "fr24"
-      },
-      "AH6171": {
+      "AH6164": {
         "board": "departures",
-        "ident": "AH6171",
-        "last_seen": 1795844272,
+        "ident": "AH6164",
+        "last_seen": 1795887795,
+        "source": "fr24"
+      },
+      "AH6165": {
+        "board": "arrivals",
+        "ident": "AH6165",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH6176": {
         "board": "arrivals",
         "ident": "AH6176",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH6177": {
         "board": "departures",
         "ident": "AH6177",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "MSR847": {
-        "altitude_m": 10972.800000000001,
-        "ident": "MSR847",
-        "last_seen": 1795857791,
-        "lat": 36.397891,
-        "lon": 7.898644,
+      "QTR9Y": {
+        "altitude_m": 10972.8,
+        "country": "Qatar",
+        "ident": "QTR9Y",
+        "last_seen": 1795887795,
+        "lat": 37.2556,
+        "lon": 7.1627,
         "on_ground": false,
-        "source": "adsb.lol",
-        "velocity": 213.0312604
-      },
-      "TVF6307": {
-        "altitude_m": 10972.800000000001,
-        "ident": "TVF6307",
-        "last_seen": 1795857791,
-        "lat": 36.873184,
-        "lon": 8.148174,
-        "on_ground": false,
-        "source": "adsb.lol",
-        "velocity": 215.3977028
+        "source": "opensky-live",
+        "velocity": 235.57
       }
     },
     "ALG": {
-      "AF1854": {
+      "AF1054": {
         "board": "arrivals",
-        "ident": "AF1854",
-        "last_seen": 1795857791,
+        "ident": "AF1054",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "AF1855": {
+      "AF1055": {
         "board": "departures",
-        "ident": "AF1855",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1000": {
-        "board": "departures",
-        "ident": "AH1000",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1001": {
-        "board": "arrivals",
-        "ident": "AH1001",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1002": {
-        "board": "departures",
-        "ident": "AH1002",
-        "last_seen": 1795843548,
-        "source": "fr24"
-      },
-      "AH1003": {
-        "board": "arrivals",
-        "ident": "AH1003",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1004": {
-        "board": "departures",
-        "ident": "AH1004",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1005": {
-        "board": "arrivals",
-        "ident": "AH1005",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1006": {
-        "board": "departures",
-        "ident": "AH1006",
-        "last_seen": 1795857791,
+        "ident": "AF1055",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH1007": {
         "board": "arrivals",
         "ident": "AH1007",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1008": {
-        "board": "departures",
-        "ident": "AH1008",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1009": {
-        "board": "arrivals",
-        "ident": "AH1009",
-        "last_seen": 1795844272,
-        "source": "fr24"
-      },
-      "AH1010": {
-        "board": "departures",
-        "ident": "AH1010",
-        "last_seen": 1795843548,
-        "source": "fr24"
-      },
-      "AH1011": {
-        "board": "arrivals",
-        "ident": "AH1011",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1020": {
-        "board": "departures",
-        "ident": "AH1020",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1021": {
-        "board": "arrivals",
-        "ident": "AH1021",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1022": {
-        "board": "departures",
-        "ident": "AH1022",
-        "last_seen": 1795843548,
-        "source": "fr24"
-      },
-      "AH1023": {
-        "board": "arrivals",
-        "ident": "AH1023",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1032": {
-        "board": "departures",
-        "ident": "AH1032",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH1033": {
         "board": "arrivals",
         "ident": "AH1033",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1040": {
-        "board": "departures",
-        "ident": "AH1040",
-        "last_seen": 1795843548,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH1041": {
         "board": "arrivals",
         "ident": "AH1041",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1044": {
-        "board": "departures",
-        "ident": "AH1044",
-        "last_seen": 1795843548,
-        "source": "fr24"
-      },
-      "AH1045": {
-        "board": "arrivals",
-        "ident": "AH1045",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1074": {
-        "board": "departures",
-        "ident": "AH1074",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH1075": {
         "board": "arrivals",
         "ident": "AH1075",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1190": {
-        "board": "departures",
-        "ident": "AH1190",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1191": {
-        "board": "arrivals",
-        "ident": "AH1191",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1209": {
-        "board": "arrivals",
-        "ident": "AH1209",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1214": {
-        "board": "departures",
-        "ident": "AH1214",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH1215": {
         "board": "arrivals",
         "ident": "AH1215",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
+        "source": "fr24"
+      },
+      "AH1224": {
+        "board": "departures",
+        "ident": "AH1224",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH1230": {
         "board": "departures",
         "ident": "AH1230",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1231": {
-        "board": "arrivals",
-        "ident": "AH1231",
-        "last_seen": 1795844272,
-        "source": "fr24"
-      },
-      "AH1452": {
-        "board": "departures",
-        "ident": "AH1452",
-        "last_seen": 1795843548,
-        "source": "fr24"
-      },
-      "AH1453": {
-        "board": "arrivals",
-        "ident": "AH1453",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1800": {
-        "board": "departures",
-        "ident": "AH1800",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1801": {
-        "board": "arrivals",
-        "ident": "AH1801",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH2004": {
-        "board": "departures",
-        "ident": "AH2004",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH2005": {
         "board": "arrivals",
         "ident": "AH2005",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH2014": {
-        "board": "departures",
-        "ident": "AH2014",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH2015": {
         "board": "arrivals",
         "ident": "AH2015",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "AH2024": {
-        "board": "departures",
-        "ident": "AH2024",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH2025": {
+      "AH2701": {
         "board": "arrivals",
-        "ident": "AH2025",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH2046": {
-        "board": "departures",
-        "ident": "AH2046",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH2047": {
-        "board": "arrivals",
-        "ident": "AH2047",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH2054": {
-        "board": "departures",
-        "ident": "AH2054",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH2055": {
-        "board": "arrivals",
-        "ident": "AH2055",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH2070": {
-        "board": "departures",
-        "ident": "AH2070",
-        "last_seen": 1795843548,
-        "source": "fr24"
-      },
-      "AH2071": {
-        "board": "arrivals",
-        "ident": "AH2071",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH2084": {
-        "board": "departures",
-        "ident": "AH2084",
-        "last_seen": 1795843548,
-        "source": "fr24"
-      },
-      "AH2085": {
-        "board": "arrivals",
-        "ident": "AH2085",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH2700": {
-        "board": "departures",
-        "ident": "AH2700",
-        "last_seen": 1795843548,
-        "source": "fr24"
-      },
-      "AH3016": {
-        "board": "departures",
-        "ident": "AH3016",
-        "last_seen": 1795843548,
-        "source": "fr24"
-      },
-      "AH3017": {
-        "board": "arrivals",
-        "ident": "AH3017",
-        "last_seen": 1795857791,
+        "ident": "AH2701",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH3018": {
         "board": "departures",
         "ident": "AH3018",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH3019": {
         "board": "arrivals",
         "ident": "AH3019",
-        "last_seen": 1795844272,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "AH3082": {
-        "board": "departures",
-        "ident": "AH3082",
-        "last_seen": 1795843548,
-        "source": "fr24"
-      },
-      "AH3181": {
+      "AH3157": {
         "board": "arrivals",
-        "ident": "AH3181",
-        "last_seen": 1795857791,
+        "ident": "AH3157",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH3200": {
         "board": "departures",
         "ident": "AH3200",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH3201": {
         "board": "arrivals",
         "ident": "AH3201",
-        "last_seen": 1795844272,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "AH3901": {
+      "AH3906": {
+        "board": "departures",
+        "ident": "AH3906",
+        "last_seen": 1795887795,
+        "source": "fr24"
+      },
+      "AH3907": {
         "board": "arrivals",
-        "ident": "AH3901",
-        "last_seen": 1795844272,
-        "source": "fr24"
-      },
-      "AH3904": {
-        "board": "departures",
-        "ident": "AH3904",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH3908": {
-        "board": "departures",
-        "ident": "AH3908",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH3909": {
-        "board": "arrivals",
-        "ident": "AH3909",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH3922": {
-        "board": "departures",
-        "ident": "AH3922",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH3923": {
-        "board": "arrivals",
-        "ident": "AH3923",
-        "last_seen": 1795844272,
-        "source": "fr24"
-      },
-      "AH4000": {
-        "board": "departures",
-        "ident": "AH4000",
-        "last_seen": 1795843548,
-        "source": "fr24"
-      },
-      "AH4001": {
-        "board": "arrivals",
-        "ident": "AH4001",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH4002": {
-        "board": "departures",
-        "ident": "AH4002",
-        "last_seen": 1795857791,
+        "ident": "AH3907",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH4003": {
         "board": "arrivals",
         "ident": "AH4003",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH4014": {
         "board": "departures",
         "ident": "AH4014",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "AH4079": {
+      "AH4015": {
         "board": "arrivals",
-        "ident": "AH4079",
-        "last_seen": 1795857791,
+        "ident": "AH4015",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "AH4900": {
+      "AH4076": {
         "board": "departures",
-        "ident": "AH4900",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH4901": {
-        "board": "arrivals",
-        "ident": "AH4901",
-        "last_seen": 1795857791,
+        "ident": "AH4076",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH4912": {
         "board": "arrivals",
         "ident": "AH4912",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
+        "source": "fr24"
+      },
+      "AH4913": {
+        "board": "departures",
+        "ident": "AH4913",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH5010": {
         "board": "departures",
         "ident": "AH5010",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH5011": {
         "board": "arrivals",
         "ident": "AH5011",
-        "last_seen": 1795843548,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "AH5041": {
-        "board": "arrivals",
-        "ident": "AH5041",
-        "last_seen": 1795844272,
-        "source": "fr24"
-      },
-      "AH5319": {
-        "board": "arrivals",
-        "ident": "AH5319",
-        "last_seen": 1795844272,
-        "source": "fr24"
-      },
-      "AH5322": {
-        "board": "arrivals",
-        "ident": "AH5322",
-        "last_seen": 1795844272,
-        "source": "fr24"
-      },
-      "AH5349": {
-        "board": "arrivals",
-        "ident": "AH5349",
-        "last_seen": 1795844272,
+      "AH5370": {
+        "board": "departures",
+        "ident": "AH5370",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH5390": {
         "board": "departures",
         "ident": "AH5390",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH6000": {
         "board": "departures",
         "ident": "AH6000",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH6007": {
-        "board": "arrivals",
-        "ident": "AH6007",
-        "last_seen": 1795844272,
-        "source": "fr24"
-      },
-      "AH6027": {
-        "board": "arrivals",
-        "ident": "AH6027",
-        "last_seen": 1795844272,
-        "source": "fr24"
-      },
-      "AH6038": {
-        "board": "departures",
-        "ident": "AH6038",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH6039": {
-        "board": "arrivals",
-        "ident": "AH6039",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH6040": {
-        "board": "departures",
-        "ident": "AH6040",
-        "last_seen": 1795843548,
-        "source": "fr24"
-      },
-      "AH6041": {
-        "board": "arrivals",
-        "ident": "AH6041",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH6051": {
         "board": "arrivals",
         "ident": "AH6051",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH6058": {
-        "board": "departures",
-        "ident": "AH6058",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH6059": {
         "board": "arrivals",
         "ident": "AH6059",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "AH6107": {
-        "board": "arrivals",
-        "ident": "AH6107",
-        "last_seen": 1795844272,
-        "source": "fr24"
-      },
-      "AH6132": {
+      "AH6118": {
         "board": "departures",
-        "ident": "AH6132",
-        "last_seen": 1795857791,
+        "ident": "AH6118",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH6133": {
         "board": "arrivals",
         "ident": "AH6133",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH6140": {
         "board": "departures",
         "ident": "AH6140",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "AH6144": {
-        "board": "departures",
-        "ident": "AH6144",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH6156": {
-        "board": "departures",
-        "ident": "AH6156",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH6157": {
+      "AH6141": {
         "board": "arrivals",
-        "ident": "AH6157",
-        "last_seen": 1795857791,
+        "ident": "AH6141",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "AH6171": {
-        "board": "arrivals",
-        "ident": "AH6171",
-        "last_seen": 1795844272,
-        "source": "fr24"
-      },
-      "AH6176": {
+      "AH6142": {
         "board": "departures",
-        "ident": "AH6176",
-        "last_seen": 1795857791,
+        "ident": "AH6142",
+        "last_seen": 1795887795,
+        "source": "fr24"
+      },
+      "AH6143": {
+        "board": "arrivals",
+        "ident": "AH6143",
+        "last_seen": 1795887795,
+        "source": "fr24"
+      },
+      "AH6146": {
+        "board": "departures",
+        "ident": "AH6146",
+        "last_seen": 1795887795,
+        "source": "fr24"
+      },
+      "AH6147": {
+        "board": "arrivals",
+        "ident": "AH6147",
+        "last_seen": 1795887795,
+        "source": "fr24"
+      },
+      "AH6170": {
+        "board": "departures",
+        "ident": "AH6170",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH6177": {
         "board": "arrivals",
         "ident": "AH6177",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH6180": {
-        "board": "departures",
-        "ident": "AH6180",
-        "last_seen": 1795843548,
-        "source": "fr24"
-      },
-      "AH6181": {
-        "board": "arrivals",
-        "ident": "AH6181",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH6184": {
         "board": "departures",
         "ident": "AH6184",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
+        "source": "fr24"
+      },
+      "AH6185": {
+        "board": "arrivals",
+        "ident": "AH6185",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH6190": {
         "board": "departures",
         "ident": "AH6190",
-        "last_seen": 1795843548,
-        "source": "fr24"
-      },
-      "AH6191": {
-        "board": "arrivals",
-        "ident": "AH6191",
-        "last_seen": 1795844272,
-        "source": "fr24"
-      },
-      "AH6196": {
-        "board": "departures",
-        "ident": "AH6196",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH6197": {
         "board": "arrivals",
         "ident": "AH6197",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "AH6200": {
-        "board": "departures",
-        "ident": "AH6200",
-        "last_seen": 1795843548,
-        "source": "fr24"
-      },
-      "AH6201": {
+      "AH6217": {
         "board": "arrivals",
-        "ident": "AH6201",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH6202": {
-        "board": "departures",
-        "ident": "AH6202",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH6212": {
-        "board": "departures",
-        "ident": "AH6212",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH6213": {
-        "board": "arrivals",
-        "ident": "AH6213",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH6216": {
-        "board": "departures",
-        "ident": "AH6216",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH6223": {
-        "board": "arrivals",
-        "ident": "AH6223",
-        "last_seen": 1795857791,
+        "ident": "AH6217",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH6224": {
         "board": "departures",
         "ident": "AH6224",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "AH6228": {
-        "board": "departures",
-        "ident": "AH6228",
-        "last_seen": 1795843548,
-        "source": "fr24"
-      },
-      "AH6229": {
+      "AH6225": {
         "board": "arrivals",
-        "ident": "AH6229",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH6232": {
-        "board": "arrivals",
-        "ident": "AH6232",
-        "last_seen": 1795843548,
+        "ident": "AH6225",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH6238": {
-        "board": "departures",
+        "board": "arrivals",
         "ident": "AH6238",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH6254": {
-        "board": "departures",
-        "ident": "AH6254",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH6255": {
         "board": "arrivals",
         "ident": "AH6255",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "AH6258": {
+      "AH6266": {
         "board": "departures",
-        "ident": "AH6258",
-        "last_seen": 1795843548,
-        "source": "fr24"
-      },
-      "AH6259": {
-        "board": "arrivals",
-        "ident": "AH6259",
-        "last_seen": 1795857791,
+        "ident": "AH6266",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH6292": {
-        "board": "departures",
+        "board": "arrivals",
         "ident": "AH6292",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "AH6297": {
-        "board": "arrivals",
-        "ident": "AH6297",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH6324": {
+      "AH6294": {
         "board": "departures",
-        "ident": "AH6324",
-        "last_seen": 1795857791,
+        "ident": "AH6294",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "AH6325": {
+      "AH6295": {
         "board": "arrivals",
-        "ident": "AH6325",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH6337": {
-        "board": "arrivals",
-        "ident": "AH6337",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH6472": {
-        "board": "arrivals",
-        "ident": "AH6472",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH6520": {
-        "board": "departures",
-        "ident": "AH6520",
-        "last_seen": 1795857791,
+        "ident": "AH6295",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH6552": {
         "board": "departures",
         "ident": "AH6552",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "AH6951": {
-        "board": "arrivals",
-        "ident": "AH6951",
-        "last_seen": 1795844272,
-        "source": "fr24"
-      },
-      "KQA108": {
-        "altitude_m": 12192,
-        "country": "Kenya",
-        "ident": "KQA108",
-        "last_seen": 1795844272,
-        "lat": 36.5286,
-        "lon": 3.3168,
-        "on_ground": false,
-        "source": "opensky-live",
-        "velocity": 234.6
-      },
-      "QR1379": {
-        "board": "arrivals",
-        "ident": "QR1379",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "QR1380": {
+      "AH6780": {
         "board": "departures",
-        "ident": "QR1380",
-        "last_seen": 1795857791,
+        "ident": "AH6780",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "QR1435": {
         "board": "arrivals",
         "ident": "QR1435",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "QR3652": {
+      "QR1436": {
         "board": "departures",
-        "ident": "QR3652",
-        "last_seen": 1795857791,
+        "ident": "QR1436",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "QR3662": {
+      "QR4936": {
+        "board": "departures",
+        "ident": "QR4936",
+        "last_seen": 1795887795,
+        "source": "fr24"
+      },
+      "QR4937": {
         "board": "arrivals",
-        "ident": "QR3662",
-        "last_seen": 1795857791,
+        "ident": "QR4937",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "QR4938": {
         "board": "departures",
         "ident": "QR4938",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
+        "source": "fr24"
+      },
+      "QR4940": {
+        "board": "departures",
+        "ident": "QR4940",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "QR4941": {
         "board": "departures",
         "ident": "QR4941",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "QR6500": {
+      "QR4944": {
         "board": "arrivals",
-        "ident": "QR6500",
-        "last_seen": 1795857791,
+        "ident": "QR4944",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "QR6503": {
-        "board": "arrivals",
-        "ident": "QR6503",
-        "last_seen": 1795844272,
-        "source": "fr24"
-      },
-      "QR6506": {
-        "board": "arrivals",
-        "ident": "QR6506",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "QR6513": {
-        "board": "arrivals",
-        "ident": "QR6513",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "SV340": {
+      "QR4945": {
         "board": "departures",
-        "ident": "SV340",
-        "last_seen": 1795857791,
+        "ident": "QR4945",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "SV341": {
+      "QR6508": {
         "board": "arrivals",
-        "ident": "SV341",
-        "last_seen": 1795857791,
+        "ident": "QR6508",
+        "last_seen": 1795887795,
+        "source": "fr24"
+      },
+      "SV342": {
+        "board": "departures",
+        "ident": "SV342",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "SV343": {
         "board": "arrivals",
         "ident": "SV343",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "SV350": {
-        "board": "departures",
-        "ident": "SV350",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "SV351": {
+      "TK655": {
         "board": "arrivals",
-        "ident": "SV351",
-        "last_seen": 1795857791,
+        "ident": "TK655",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "TK6229": {
-        "board": "arrivals",
-        "ident": "TK6229",
-        "last_seen": 1795844272,
-        "source": "fr24"
-      },
-      "TK6419": {
+      "TK656": {
         "board": "departures",
-        "ident": "TK6419",
-        "last_seen": 1795843548,
-        "source": "fr24"
-      },
-      "TK651": {
-        "board": "arrivals",
-        "ident": "TK651",
-        "last_seen": 1795844272,
-        "source": "fr24"
-      },
-      "TK652": {
-        "board": "departures",
-        "ident": "TK652",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "TK653": {
-        "board": "arrivals",
-        "ident": "TK653",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "TK654": {
-        "board": "departures",
-        "ident": "TK654",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "TK851": {
-        "board": "arrivals",
-        "ident": "TK851",
-        "last_seen": 1795844272,
-        "source": "fr24"
-      },
-      "TK852": {
-        "board": "departures",
-        "ident": "TK852",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "TK8670": {
-        "board": "departures",
-        "ident": "TK8670",
-        "last_seen": 1795843548,
-        "source": "fr24"
-      },
-      "TK8671": {
-        "board": "arrivals",
-        "ident": "TK8671",
-        "last_seen": 1795857791,
+        "ident": "TK656",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "TK8672": {
         "board": "departures",
         "ident": "TK8672",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "TK8673": {
         "board": "arrivals",
         "ident": "TK8673",
-        "last_seen": 1795844272,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "TU374": {
-        "board": "arrivals",
-        "ident": "TU374",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "TU375": {
-        "board": "departures",
-        "ident": "TU375",
-        "last_seen": 1795857791,
-        "source": "fr24"
+      "WZZ374": {
+        "altitude_m": 10370.82,
+        "country": "Hungary",
+        "ident": "WZZ374",
+        "last_seen": 1795887795,
+        "lat": 36.9275,
+        "lon": 2.8265,
+        "on_ground": false,
+        "source": "opensky-live",
+        "velocity": 229.16
       }
     },
     "BJA": {
-      "AH1112": {
-        "board": "departures",
-        "ident": "AH1112",
-        "last_seen": 1795844272,
-        "source": "fr24"
-      },
       "AH1113": {
         "board": "arrivals",
         "ident": "AH1113",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1115": {
-        "board": "arrivals",
-        "ident": "AH1115",
-        "last_seen": 1795844272,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH6051": {
         "board": "departures",
         "ident": "AH6051",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "DAH3016": {
-        "altitude_m": 9235.44,
-        "country": "Algeria",
-        "ident": "DAH3016",
-        "last_seen": 1795857791,
-        "lat": 36.7108,
-        "lon": 5.1662,
+      "WMT48QN": {
+        "altitude_m": 10972.8,
+        "country": "Malta",
+        "ident": "WMT48QN",
+        "last_seen": 1795887795,
+        "lat": 36.4976,
+        "lon": 5.5658,
         "on_ground": false,
         "source": "opensky-live",
-        "velocity": 239.09
-      },
-      "DAH3019": {
-        "altitude_m": 7620,
-        "country": "Algeria",
-        "ident": "DAH3019",
-        "last_seen": 1795843548,
-        "lat": 36.8673,
-        "lon": 5.1635,
-        "on_ground": false,
-        "source": "opensky-live",
-        "velocity": 229.72
-      },
-      "DAH6027": {
-        "altitude_m": 5478.78,
-        "country": "Algeria",
-        "ident": "DAH6027",
-        "last_seen": 1795843548,
-        "lat": 36.9297,
-        "lon": 4.3732,
-        "on_ground": false,
-        "source": "opensky-live",
-        "velocity": 198.64
-      },
-      "DAH6951": {
-        "altitude_m": 5707.38,
-        "country": "Algeria",
-        "ident": "DAH6951",
-        "last_seen": 1795857791,
-        "lat": 36.9171,
-        "lon": 4.3499,
-        "on_ground": false,
-        "source": "opensky-live",
-        "velocity": 216.42
+        "velocity": 218.71
       }
     },
     "BSK": {
       "AH1124": {
         "board": "departures",
         "ident": "AH1124",
-        "last_seen": 1795844272,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH1125": {
         "board": "arrivals",
         "ident": "AH1125",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH6040": {
         "board": "arrivals",
         "ident": "AH6040",
-        "last_seen": 1795844272,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH6041": {
         "board": "departures",
         "ident": "AH6041",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       }
     },
     "CZL": {
-      "AH1122": {
-        "board": "departures",
-        "ident": "AH1122",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
       "AH1123": {
         "board": "arrivals",
         "ident": "AH1123",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1170": {
-        "board": "departures",
-        "ident": "AH1170",
-        "last_seen": 1795844272,
-        "source": "fr24"
-      },
-      "AH1171": {
-        "board": "arrivals",
-        "ident": "AH1171",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1198": {
-        "board": "departures",
-        "ident": "AH1198",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1199": {
-        "board": "arrivals",
-        "ident": "AH1199",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1426": {
-        "board": "departures",
-        "ident": "AH1426",
-        "last_seen": 1795844272,
-        "source": "fr24"
-      },
-      "AH1427": {
-        "board": "arrivals",
-        "ident": "AH1427",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1460": {
-        "board": "departures",
-        "ident": "AH1460",
-        "last_seen": 1795844272,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH1461": {
         "board": "arrivals",
         "ident": "AH1461",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH3022": {
         "board": "departures",
         "ident": "AH3022",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "AH3914": {
-        "board": "departures",
-        "ident": "AH3914",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH3915": {
+      "AH3023": {
         "board": "arrivals",
-        "ident": "AH3915",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH6190": {
-        "board": "arrivals",
-        "ident": "AH6190",
-        "last_seen": 1795844272,
-        "source": "fr24"
-      },
-      "AH6191": {
-        "board": "departures",
-        "ident": "AH6191",
-        "last_seen": 1795844272,
+        "ident": "AH3023",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH6196": {
         "board": "arrivals",
         "ident": "AH6196",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH6197": {
         "board": "departures",
         "ident": "AH6197",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "AH6258": {
-        "board": "departures",
-        "ident": "AH6258",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH6259": {
+      "AH6343": {
         "board": "arrivals",
-        "ident": "AH6259",
-        "last_seen": 1795857791,
+        "ident": "AH6343",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "AH6324": {
+      "AH6346": {
+        "board": "departures",
+        "ident": "AH6346",
+        "last_seen": 1795887795,
+        "source": "fr24"
+      },
+      "AH6347": {
         "board": "arrivals",
-        "ident": "AH6324",
-        "last_seen": 1795857791,
+        "ident": "AH6347",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "AH6325": {
+      "AH6356": {
         "board": "departures",
-        "ident": "AH6325",
-        "last_seen": 1795857791,
+        "ident": "AH6356",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "AH6342": {
-        "board": "departures",
-        "ident": "AH6342",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "DAH3025": {
-        "altitude_m": 10668.0,
-        "ident": "DAH3025",
-        "last_seen": 1795857791,
-        "lat": 36.734092,
-        "lon": 6.665955,
-        "on_ground": false,
-        "source": "adsb.lol",
-        "velocity": 244.0007892
-      },
-      "TK1411": {
+      "AH6357": {
         "board": "arrivals",
-        "ident": "TK1411",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "TK1412": {
-        "board": "departures",
-        "ident": "TK1412",
-        "last_seen": 1795857791,
+        "ident": "AH6357",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "TK8666": {
         "board": "departures",
         "ident": "TK8666",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
+        "source": "fr24"
+      },
+      "TK8667": {
+        "board": "arrivals",
+        "ident": "TK8667",
+        "last_seen": 1795887795,
         "source": "fr24"
       }
     },
@@ -1325,299 +637,304 @@
     "IAM": {},
     "OGX": {},
     "ORN": {
-      "AF1530": {
-        "board": "arrivals",
-        "ident": "AF1530",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AF1531": {
-        "board": "departures",
-        "ident": "AF1531",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1060": {
-        "board": "departures",
-        "ident": "AH1060",
-        "last_seen": 1795844272,
-        "source": "fr24"
-      },
-      "AH1061": {
-        "board": "arrivals",
-        "ident": "AH1061",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1068": {
-        "board": "departures",
-        "ident": "AH1068",
-        "last_seen": 1795844272,
-        "source": "fr24"
-      },
-      "AH1069": {
-        "board": "arrivals",
-        "ident": "AH1069",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1078": {
-        "board": "departures",
-        "ident": "AH1078",
-        "last_seen": 1795857791,
-        "source": "fr24"
+      "AFR1531": {
+        "dest": "CDG",
+        "first_seen": 1795869230,
+        "ident": "AFR1531",
+        "last_seen": 1795887795,
+        "origin": "ORN",
+        "source": "opensky"
       },
       "AH1079": {
         "board": "arrivals",
         "ident": "AH1079",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1080": {
-        "board": "departures",
-        "ident": "AH1080",
-        "last_seen": 1795844272,
-        "source": "fr24"
-      },
-      "AH1081": {
-        "board": "arrivals",
-        "ident": "AH1081",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH1084": {
-        "board": "departures",
-        "ident": "AH1084",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH1085": {
         "board": "arrivals",
         "ident": "AH1085",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH2016": {
-        "board": "departures",
-        "ident": "AH2016",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH2017": {
-        "board": "arrivals",
-        "ident": "AH2017",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH3024": {
-        "board": "departures",
-        "ident": "AH3024",
-        "last_seen": 1795844272,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH3025": {
         "board": "arrivals",
         "ident": "AH3025",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "AH3910": {
-        "board": "departures",
-        "ident": "AH3910",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH3911": {
+      "AH6164": {
         "board": "arrivals",
-        "ident": "AH3911",
-        "last_seen": 1795857791,
+        "ident": "AH6164",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "AH6180": {
-        "board": "arrivals",
-        "ident": "AH6180",
-        "last_seen": 1795844272,
-        "source": "fr24"
-      },
-      "AH6181": {
+      "AH6165": {
         "board": "departures",
-        "ident": "AH6181",
-        "last_seen": 1795844272,
+        "ident": "AH6165",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH6184": {
         "board": "arrivals",
         "ident": "AH6184",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "AH6185": {
         "board": "departures",
         "ident": "AH6185",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "AH6380": {
+      "AH6390": {
         "board": "departures",
-        "ident": "AH6380",
-        "last_seen": 1795857791,
+        "ident": "AH6390",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "AH6381": {
+      "AH6391": {
         "board": "arrivals",
-        "ident": "AH6381",
-        "last_seen": 1795857791,
+        "ident": "AH6391",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "AH6388": {
+      "AH6404": {
         "board": "departures",
-        "ident": "AH6388",
-        "last_seen": 1795844272,
+        "ident": "AH6404",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "AH6389": {
+      "AH6405": {
         "board": "arrivals",
-        "ident": "AH6389",
-        "last_seen": 1795857791,
+        "ident": "AH6405",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "GFA143": {
-        "altitude_m": 11582.4,
-        "country": "Bahrain",
-        "ident": "GFA143",
-        "last_seen": 1795843548,
-        "lat": 35.4276,
-        "lon": -0.3583,
-        "on_ground": false,
-        "source": "opensky-live",
-        "velocity": 246.27
+      "AH6780": {
+        "board": "arrivals",
+        "ident": "AH6780",
+        "last_seen": 1795887795,
+        "source": "fr24"
+      },
+      "DAH1060": {
+        "dest": "ORY",
+        "first_seen": 1795849701,
+        "ident": "DAH1060",
+        "last_seen": 1795887795,
+        "origin": "ORN",
+        "source": "opensky"
+      },
+      "DAH1078": {
+        "dest": "LIL",
+        "first_seen": 1795877705,
+        "ident": "DAH1078",
+        "last_seen": 1795887795,
+        "origin": "ORN",
+        "source": "opensky"
+      },
+      "DAH1080": {
+        "dest": "LYS",
+        "first_seen": 1795851239,
+        "ident": "DAH1080",
+        "last_seen": 1795887795,
+        "origin": "ORN",
+        "source": "opensky"
+      },
+      "DAH1084": {
+        "dest": "؟",
+        "first_seen": 1795879499,
+        "ident": "DAH1084",
+        "last_seen": 1795887795,
+        "origin": "ORN",
+        "source": "opensky"
+      },
+      "DAH2016": {
+        "dest": "LEAL",
+        "first_seen": 1795875901,
+        "ident": "DAH2016",
+        "last_seen": 1795887795,
+        "origin": "ORN",
+        "source": "opensky"
+      },
+      "DAH2017": {
+        "dest": "ORN",
+        "first_seen": 1795882835,
+        "ident": "DAH2017",
+        "last_seen": 1795887795,
+        "origin": "LEAL",
+        "source": "opensky"
+      },
+      "DAH3024": {
+        "dest": "؟",
+        "first_seen": 1795854699,
+        "ident": "DAH3024",
+        "last_seen": 1795887795,
+        "origin": "ORN",
+        "source": "opensky"
+      },
+      "DAH3025": {
+        "dest": "ORN",
+        "first_seen": 1795872820,
+        "ident": "DAH3025",
+        "last_seen": 1795887795,
+        "origin": "؟",
+        "source": "opensky"
+      },
+      "DTH1515": {
+        "dest": "؟",
+        "first_seen": 1795867470,
+        "ident": "DTH1515",
+        "last_seen": 1795887795,
+        "origin": "ORN",
+        "source": "opensky"
+      },
+      "DTH2353": {
+        "dest": "؟",
+        "first_seen": 1795875068,
+        "ident": "DTH2353",
+        "last_seen": 1795887795,
+        "origin": "ORN",
+        "source": "opensky"
+      },
+      "OYO3": {
+        "dest": "ORN",
+        "first_seen": 1795846563,
+        "ident": "OYO3",
+        "last_seen": 1795887795,
+        "origin": "LFPB",
+        "source": "opensky"
       },
       "QR3687": {
         "board": "arrivals",
         "ident": "QR3687",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "QR3712": {
         "board": "departures",
         "ident": "QR3712",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
       "QR4941": {
         "board": "arrivals",
         "ident": "QR4941",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "QR6506": {
-        "board": "departures",
-        "ident": "QR6506",
-        "last_seen": 1795844272,
-        "source": "fr24"
-      },
-      "RYR92SH": {
-        "altitude_m": 11277.6,
+      "RYR87SP": {
+        "altitude_m": 10972.8,
         "country": "Malta",
-        "ident": "RYR92SH",
-        "last_seen": 1795857791,
-        "lat": 35.4236,
-        "lon": -1.1612,
+        "ident": "RYR87SP",
+        "last_seen": 1795887795,
+        "lat": 35.6693,
+        "lon": -0.5962,
         "on_ground": false,
         "source": "opensky-live",
-        "velocity": 228.1
+        "velocity": 231.01
       },
-      "SV2093": {
-        "board": "departures",
-        "ident": "SV2093",
-        "last_seen": 1795844272,
-        "source": "fr24"
-      },
-      "TK493": {
-        "board": "arrivals",
-        "ident": "TK493",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "TK494": {
-        "board": "departures",
-        "ident": "TK494",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "TK8668": {
-        "board": "departures",
-        "ident": "TK8668",
-        "last_seen": 1795844272,
-        "source": "fr24"
+      "THY3DJ": {
+        "dest": "IST",
+        "first_seen": 1795868932,
+        "ident": "THY3DJ",
+        "last_seen": 1795887795,
+        "origin": "ORN",
+        "source": "opensky"
       },
       "TK8669": {
         "board": "arrivals",
         "ident": "TK8669",
-        "last_seen": 1795857791,
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "TU708": {
-        "board": "arrivals",
-        "ident": "TU708",
-        "last_seen": 1795857791,
-        "source": "fr24"
+      "TVF37YX": {
+        "dest": "LYS",
+        "first_seen": 1795876715,
+        "ident": "TVF37YX",
+        "last_seen": 1795887795,
+        "origin": "ORN",
+        "source": "opensky"
       },
-      "TU709": {
-        "board": "departures",
-        "ident": "TU709",
-        "last_seen": 1795857791,
-        "source": "fr24"
+      "TVF49SD": {
+        "dest": "ORN",
+        "first_seen": 1795880461,
+        "ident": "TVF49SD",
+        "last_seen": 1795887795,
+        "origin": "MRS",
+        "source": "opensky"
+      },
+      "TVF81UN": {
+        "dest": "ORY",
+        "first_seen": 1795868445,
+        "ident": "TVF81UN",
+        "last_seen": 1795887795,
+        "origin": "ORN",
+        "source": "opensky"
+      },
+      "VLG42AG": {
+        "dest": "ORN",
+        "first_seen": 1795871944,
+        "ident": "VLG42AG",
+        "last_seen": 1795887795,
+        "origin": "LEAL",
+        "source": "opensky"
+      },
+      "VLG47AG": {
+        "dest": "LEAL",
+        "first_seen": 1795878122,
+        "ident": "VLG47AG",
+        "last_seen": 1795887795,
+        "origin": "ORN",
+        "source": "opensky"
       }
     },
-    "SIF": {},
+    "SIF": {
+      "WMT48QN": {
+        "altitude_m": 10972.8,
+        "country": "Malta",
+        "ident": "WMT48QN",
+        "last_seen": 1795887795,
+        "lat": 36.4976,
+        "lon": 5.5658,
+        "on_ground": false,
+        "source": "opensky-live",
+        "velocity": 218.71
+      }
+    },
     "TGR": {},
     "TIN": {},
     "TLM": {
-      "AH370": {
-        "board": "departures",
-        "ident": "AH370",
-        "last_seen": 1795857791,
-        "source": "fr24"
-      },
-      "AH6570": {
+      "AH471": {
         "board": "arrivals",
-        "ident": "AH6570",
-        "last_seen": 1795844272,
+        "ident": "AH471",
+        "last_seen": 1795887795,
         "source": "fr24"
       },
-      "GFA143": {
-        "altitude_m": 11574.78,
-        "country": "Bahrain",
-        "ident": "GFA143",
-        "last_seen": 1795844272,
-        "lat": 34.7885,
-        "lon": -2.1285,
-        "on_ground": false,
-        "source": "opensky-live",
-        "velocity": 245.5
+      "AH6118": {
+        "board": "arrivals",
+        "ident": "AH6118",
+        "last_seen": 1795887795,
+        "source": "fr24"
       },
-      "RYR52ML": {
-        "altitude_m": 10972.8,
-        "country": "Ireland",
-        "ident": "RYR52ML",
-        "last_seen": 1795857791,
-        "lat": 35.0592,
-        "lon": -1.4708,
-        "on_ground": false,
-        "source": "opensky-live",
-        "velocity": 230.75
+      "RYR69SM": {
+        "dest": "TLM",
+        "first_seen": 1795877939,
+        "ident": "RYR69SM",
+        "last_seen": 1795887795,
+        "origin": "LFOB",
+        "source": "opensky"
       },
-      "RYR92SH": {
-        "altitude_m": 11277.6,
-        "country": "Malta",
-        "ident": "RYR92SH",
-        "last_seen": 1795857791,
-        "lat": 35.42,
-        "lon": -1.1656,
+      "TCEMR": {
+        "altitude_m": 11887.2,
+        "country": "Turkey",
+        "ident": "TCEMR",
+        "last_seen": 1795887795,
+        "lat": 34.8468,
+        "lon": -1.8493,
         "on_ground": false,
         "source": "opensky-live",
-        "velocity": 228.1
+        "velocity": 248.25
       }
     },
     "TMR": {}
@@ -1855,5 +1172,5 @@
       "source": "opensky"
     }
   },
-  "last_run": 1795857791
+  "last_run": 1795887795
 }
