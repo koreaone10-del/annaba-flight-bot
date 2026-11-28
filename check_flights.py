@@ -7,6 +7,10 @@ Sources (best effort, merged per airport):
   1. OpenSky Network (free, no key) — live ADS-B traffic + arrivals/departures.
   2. Flightradar24 airport boards (free web pages, no login) — schedule +
      charter/cargo/ambulance flights that passenger schedules may miss.
+  3. Flightradar24 live feed (feed.js, public endpoint, no key) — the
+     live map data itself: positions, origin/dest, ground flag.
+  4. adsb.lol (free, no key, open source) — live ADS-B positions near
+     each region, as a second live confirmation.
 Alerts go to Telegram via the Bot API (free, official).
 State lives in state.json, committed back to the repo by the workflow.
 
@@ -211,6 +215,102 @@ def fetch_airport(iata):
     return iata, merged
 
 
+def fr24_live_feed():
+    """FR24 live map feed (feed.js): one Algeria-wide box.
+
+    Public endpoint, no key — the same data the FR24 live map shows.
+    Each aircraft is a list: [lat, lon, track, alt_ft, speed_kts,
+    squawk, radar, type, reg, timestamp, origin, dest, flight,
+    on_ground(0/1), vspeed, callsign, ...]. Cloudflare may block some
+    IPs (it blocked our dev VM); the boards already work on GitHub
+    runners, so this is best-effort and never fails the run.
+    """
+    bounds = "18.9,37.5,-8.7,12.0"  # south,north,west,east — all Algeria
+    url = ("https://data-live.flightradar24.com/zones/fcgi/feed.js"
+           f"?bounds={bounds}&faa=1&satellite=1&mlat=1&flarm=1&adsb=1"
+           "&gnd=1&air=1&vehicles=1&estimated=1&maxage=14400"
+           "&gliders=1&stats=1")
+    try:
+        req = urllib.request.Request(
+            url, headers={**UA, "Referer": "https://www.flightradar24.com/"})
+        with urllib.request.urlopen(req, timeout=25) as r:
+            data = json.loads(r.read().decode("utf-8", "replace"))
+    except Exception as e:
+        print(f"[fr24 live] failed: {e}", file=sys.stderr)
+        return {}
+    out = {}
+    for key, v in data.items():
+        if not isinstance(v, list) or len(v) < 16:
+            continue
+        try:
+            flight = (str(v[12] or "").strip() or
+                      str(v[15] or "").strip())
+            if not flight:
+                continue
+            alt_ft = v[3] if isinstance(v[3], (int, float)) else None
+            spd = v[4] if isinstance(v[4], (int, float)) else None
+            out[flight] = {
+                "ident": flight,
+                "origin": (str(v[10] or "").strip() or None),
+                "dest": (str(v[11] or "").strip() or None),
+                "on_ground": (v[13] == 1),
+                "altitude_m": (alt_ft * 0.3048 if alt_ft is not None
+                               else None),
+                "lat": v[0], "lon": v[1],
+                "velocity": (spd * 0.514444 if spd is not None else None),
+                "source": "fr24-live",
+            }
+        except Exception:
+            continue
+    print(f"[fr24 live] found {len(out)} aircraft")
+    return out
+
+
+def adsb_lol_live():
+    """adsb.lol point feeds: live ADS-B near 4 regional hubs.
+
+    Free, no key, open source (api.adsb.lol). Returns callsign +
+    position + altitude + speed, but no origin/dest — those come from
+    OpenSky flights data when the callsign matches. Only confirms
+    airborne (alt > 1000 ft) or on-ground (alt < 300 ft and slow);
+    in between it only adds position, never a ground state.
+    """
+    points = [(36.69, 3.22), (35.63, -0.61), (36.82, 7.81), (22.81, 5.45)]
+    out = {}
+    for lat, lon in points:
+        url = f"https://api.adsb.lol/v2/point/{lat}/{lon}/200"
+        try:
+            data = get_json(url)
+        except Exception as e:
+            print(f"[adsb.lol {lat},{lon}] failed: {e}", file=sys.stderr)
+            continue
+        for a in data.get("ac") or []:
+            try:
+                ident = (a.get("flight") or "").strip()
+                if not ident:
+                    continue
+                alt_ft = a.get("alt_baro")
+                gs = a.get("gs")
+                entry = {"ident": ident, "lat": a.get("lat"),
+                         "lon": a.get("lon"),
+                         "velocity": (gs * 0.514444
+                                    if isinstance(gs, (int, float))
+                                    else None),
+                         "source": "adsb.lol"}
+                if isinstance(alt_ft, (int, float)):
+                    entry["altitude_m"] = alt_ft * 0.3048
+                    if alt_ft > 1000:
+                        entry["on_ground"] = False
+                    elif alt_ft < 300 and isinstance(gs, (int, float)) \
+                            and gs < 60:
+                        entry["on_ground"] = True
+                out.setdefault(ident, entry)
+            except Exception:
+                continue
+    print(f"[adsb.lol] found {len(out)} aircraft")
+    return out
+
+
 # ---------------- state / alerts ----------------
 
 def load_state():
@@ -279,6 +379,29 @@ def main():
 
     with ThreadPoolExecutor(max_workers=8) as ex:
         results = dict(ex.map(fetch_airport, wanted))
+
+    # Global live feeds, fetched once and merged into every airport
+    # they touch: FR24 live (has origin/dest) and adsb.lol (position
+    # only — merges by callsign or by proximity to the airport).
+    live = {}
+    for src in (fr24_live_feed(), adsb_lol_live()):
+        for ident, v in src.items():
+            live.setdefault(ident, v)
+    for iata, merged in results.items():
+        _icao, lat, lon, _an = AIRPORTS[iata]
+        for ident, v in live.items():
+            if v.get("origin") == iata or v.get("dest") == iata:
+                merged.setdefault(ident, v)
+            elif ident in merged:
+                cur = merged[ident]
+                for k in ("on_ground", "altitude_m", "lat", "lon",
+                          "velocity"):
+                    if v.get(k) is not None and cur.get(k) is None:
+                        cur[k] = v[k]
+            elif (v.get("lat") is not None
+                    and abs(v["lat"] - lat) < 0.5
+                    and abs(v["lon"] - lon) < 0.8):
+                merged.setdefault(ident, v)
 
     alerts = []
     for iata, merged in results.items():
