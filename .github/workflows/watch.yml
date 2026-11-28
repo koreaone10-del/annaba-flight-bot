@@ -27,6 +27,7 @@ jobs:
           GREEN_API_ID_INSTANCE: ${{ secrets.GREEN_API_ID_INSTANCE }}
           GREEN_API_TOKEN: ${{ secrets.GREEN_API_TOKEN }}
           GREEN_API_PHONE: ${{ secrets.GREEN_API_PHONE }}
+          GREEN_API_GROUP_ID: ${{ secrets.GREEN_API_GROUP_ID }}
           CALLMEBOT_PHONE: ${{ secrets.CALLMEBOT_PHONE }}
           CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
         run: python3 check_flights.py
