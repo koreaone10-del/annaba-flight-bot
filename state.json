@@ -1,14 +1,49 @@
 {
   "alerted": [
+    "🛫 رحلة جديدة على لوحة عنابة: AH1156 (departures — مصدر Flightradar24)",
+    "🛫 رحلة جديدة على لوحة عنابة: AH6007 (departures — مصدر Flightradar24)",
+    "🛫 رحلة جديدة على لوحة عنابة: AH6170 (arrivals — مصدر Flightradar24)",
+    "🛫 رحلة جديدة على لوحة عنابة: AH6171 (departures — مصدر Flightradar24)",
+    "🛫 رحلة جديدة على لوحة عنابة: AH6421 (arrivals — مصدر Flightradar24)",
     "🛫 رحلة جديدة: DAH6117 إلى عنابة",
     "🛫 رحلة جديدة: DTH2203 من وهران إلى عنابة"
   ],
   "flights": {
+    "AH1156": {
+      "board": "departures",
+      "ident": "AH1156",
+      "last_seen": 1795826379,
+      "source": "fr24"
+    },
+    "AH6007": {
+      "board": "departures",
+      "ident": "AH6007",
+      "last_seen": 1795826379,
+      "source": "fr24"
+    },
+    "AH6170": {
+      "board": "arrivals",
+      "ident": "AH6170",
+      "last_seen": 1795826379,
+      "source": "fr24"
+    },
+    "AH6171": {
+      "board": "departures",
+      "ident": "AH6171",
+      "last_seen": 1795826379,
+      "source": "fr24"
+    },
+    "AH6421": {
+      "board": "arrivals",
+      "ident": "AH6421",
+      "last_seen": 1795826379,
+      "source": "fr24"
+    },
     "DAH6117": {
       "dest": "AAE",
       "first_seen": 1795796388,
       "ident": "DAH6117",
-      "last_seen": 1795826118,
+      "last_seen": 1795826379,
       "origin": "؟",
       "source": "opensky"
     },
@@ -16,10 +51,10 @@
       "dest": "AAE",
       "first_seen": 1795795774,
       "ident": "DTH2203",
-      "last_seen": 1795826118,
+      "last_seen": 1795826379,
       "origin": "ORN",
       "source": "opensky"
     }
   },
-  "last_run": 1795826118
+  "last_run": 1795826379
 }
