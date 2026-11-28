@@ -19,6 +19,9 @@ jobs:
           python-version: "3.12"
       - name: Check flights and alert
         env:
+          GREEN_API_ID_INSTANCE: ${{ secrets.GREEN_API_ID_INSTANCE }}
+          GREEN_API_TOKEN: ${{ secrets.GREEN_API_TOKEN }}
+          GREEN_API_PHONE: ${{ secrets.GREEN_API_PHONE }}
           CALLMEBOT_PHONE: ${{ secrets.CALLMEBOT_PHONE }}
           CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
         run: python3 check_flights.py
