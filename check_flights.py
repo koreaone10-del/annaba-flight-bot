@@ -1,508 +1,271 @@
 #!/usr/bin/env python3
-"""
-Algeria airports flight watch — free, keyless, standalone.
+"""Algeria airports flight watch — v2 (menu bot edition).
 
-Runs on GitHub Actions. No API keys, no paid services.
-Sources (best effort, merged per airport):
-  1. OpenSky Network (free, no key) — live ADS-B traffic + arrivals/departures.
-  2. Flightradar24 airport boards (free web pages, no login) — schedule +
-     charter/cargo/ambulance flights that passenger schedules may miss.
-  3. Flightradar24 live feed (feed.js, public endpoint, no key) — the
-     live map data itself: positions, origin/dest, ground flag.
-  4. adsb.lol (free, no key, open source) — live ADS-B positions near
-     each region, as a second live confirmation.
-Alerts go to Telegram via the Bot API (free, official).
-State lives in state.json, committed back to the repo by the workflow.
+Runs on GitHub Actions every 30 min. Stdlib only, no keys, no paid
+services. Reads per-worker settings from settings.json (written by the
+Telegram menu bot) and sends each worker only their airports + alert
+types, in their chosen format (short = the agreed wording only,
+full = + a second line with confirmed registration, aircraft type,
+live speed, altitude and seat CAPACITY).
 
-Billing honesty: GitHub bills Actions per whole minute per job (1 min
-minimum). A 5-minute cadence = 288 runs/day = ~8,640 min/month, far above
-the 2,000 free minutes. The default cadence here is every 30 minutes
-(~1,440 min/month), which fits the free tier. For 5-minute alerts use the
-Muse watch or a Cloudflare Worker; see README.
+Accuracy rules (encoded here, not just documented):
+  * Board "Scheduled" is a plan, never proof. A departure/arrival
+    alert needs LIVE corroboration (ADS-B on_ground transition,
+    OpenSky firstSeen/lastSeen + live activity, FR24 Landed).
+  * No gate-delay alert from "still Scheduled past its time" alone.
+  * Registration/type/speed appear only when a live source confirms
+    them (see flight_common.reg_confirmed / type_confirmed).
+  * Passenger numbers are NEVER shown: no public source publishes
+    them. Seat capacity (~N seats) is shown instead, labelled as
+    capacity.
+
+Billing honesty: Actions bills per whole minute (1 min minimum).
+30-min cadence = ~1,440 min/month, inside the 2,000 free minutes.
+5-min cadence would be ~8,640 min/month — use the Muse watch or a
+Cloudflare Worker for that; see README.
 """
+import datetime
 import json
-import math
 import os
-import re
 import sys
 import time
-import urllib.error
-import urllib.parse
 import urllib.request
-from concurrent.futures import ThreadPoolExecutor
 
-STATE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "state.json")
-UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
-                    "(KHTML, like Gecko) Chrome/120.0 Safari/537.36"}
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import flight_common as fc
+import settings as st
 
-# IATA -> (ICAO, lat, lon, Arabic name). 16 Algerian airports with service.
-AIRPORTS = {
-    "ALG": ("DAAG", 36.69, 3.22, "الجزائر"),
-    "ORN": ("DAOO", 35.63, -0.61, "وهران"),
-    "AAE": ("DABB", 36.82, 7.81, "عنابة"),
-    "CZL": ("DAUZ", 36.28, 6.62, "قسنطينة"),
-    "BJA": ("DABD", 36.71, 5.07, "بجاية"),
-    "TLM": ("DAON", 35.01, -1.45, "تلمسان"),
-    "SIF": ("DABS", 36.18, 5.41, "سطيف"),
-    "BSK": ("DABC", 34.79, 5.74, "بسكرة"),
-    "HRM": ("DAUH", 31.67, 6.14, "حاسي مسعود"),
-    "OGX": ("DAOR", 31.93, 5.40, "ورقلة"),
-    "TMR": ("DAAT", 22.81, 5.45, "تمنراست"),
-    "TGR": ("DAUT", 33.06, 6.09, "تقرت"),
-    "ELU": ("DAUE", 33.51, 6.78, "الوادي"),
-    "IAM": ("DAAI", 28.05, 9.64, "إليزي"),
-    "GHA": ("DAUG", 32.38, 3.79, "غرداية"),
-    "TIN": ("DAOF", 27.70, -8.17, "تندوف"),
-}
+BASE = os.path.dirname(os.path.abspath(__file__))
+STATE_FILE = os.path.join(BASE, "state.json")
+ALGIERS = datetime.timezone(datetime.timedelta(hours=1))
 
-CITIES = {
-    # Algeria
-    "ALG": "الجزائر", "AAE": "عنابة", "ORN": "وهران", "TMR": "تمنراست",
-    "CZL": "قسنطينة", "BJA": "بجاية", "TLM": "تلمسان", "SIF": "سطيف",
-    "BSK": "بسكرة", "HRM": "حاسي مسعود", "OGX": "ورقلة", "TGR": "تقرت",
-    "ELU": "الوادي", "IAM": "إليزي", "GHA": "غرداية", "TIN": "تندوف",
-    # France / Europe
-    "MRS": "مرسيليا", "ORY": "باريس", "CDG": "باريس", "LYS": "ليون",
-    "NTE": "نانت", "TLS": "تولوز", "LIL": "ليل", "MPL": "مونبلييه",
-    "BOD": "بوردو", "AJA": "أجاكسيو", "BIA": "باستيا",
-    "LHR": "لندن", "LGW": "لندن", "STN": "لندن", "MAN": "مانشستر",
-    "FRA": "فرانكفورت", "MUC": "ميونخ", "DUS": "دوسلدورف",
-    "AMS": "أمستردام", "BRU": "بروكسل", "CRL": "شارلروا",
-    "GVA": "جنيف", "ZRH": "زيورخ", "FCO": "روما", "MXP": "ميلانو",
-    "VIE": "فيينا", "LIS": "لشبونة", "OPO": "بورتو",
-    "MAD": "مدريد", "BCN": "برشلونة", "PMI": "مايوركا", "VLC": "فالنسيا",
-    "ALC": "أليكانتي", "CPH": "كوبنهاغن", "OSL": "أوسلو",
-    "ARN": "ستوكهولم", "WAW": "وارسو", "PRG": "براغ", "BUD": "بودابست",
-    "ATH": "أثينا",
-    # Turkey / Middle East
-    "IST": "إسطنبول", "SAW": "إسطنبول", "AYT": "أنطاليا", "ESB": "أنقرة",
-    "DOH": "الدوحة", "DXB": "دبي", "AUH": "أبوظبي", "RUH": "الرياض",
-    "JED": "جدة", "MED": "المدينة", "CAI": "القاهرة",
-    # Tunisia / Morocco (expansion)
-    "TUN": "تونس", "MIR": "المنستير", "DJE": "جربة", "NBE": "انفيذة",
-    "SFA": "صفاقس", "TOE": "توزر", "GAF": "قفصة", "TAB": "طبرقة",
-    "CMN": "الدار البيضاء", "RAK": "مراكش", "AGA": "أكادير",
-    "FEZ": "فاس", "TNG": "طنجة", "RBA": "الرباط", "OUD": "وجدة",
-    "NDR": "الناظور", "TTU": "تطوان", "ESU": "الصويرة",
-}
+SET_FIELDS = ("reg_sources", "type_sources", "dep_sources",
+              "arr_sources", "sources")
 
 
-def city(code):
-    """Arabic city name for a known IATA airport code, else None."""
-    return CITIES.get(code)
-
-
-def now_hhmm():
-    import datetime
+def fmt_hhmm(epoch):
+    if not epoch:
+        return None
     try:
-        tz = datetime.timezone(datetime.timedelta(hours=1))  # Africa/Algiers
-        return datetime.datetime.now(tz).strftime("%H:%M")
+        return datetime.datetime.fromtimestamp(epoch, ALGIERS).strftime("%H:%M")
     except Exception:
-        return time.strftime("%H:%M")
+        return None
 
 
-def get_json(url, timeout=20):
-    req = urllib.request.Request(url, headers=UA)
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as r:
-            return json.loads(r.read().decode("utf-8", "replace"))
-    except urllib.error.HTTPError as e:
-        if e.code == 404:  # OpenSky: 404 + empty list = no flights
-            return []
-        raise
+def normalize_record(rec):
+    """Old state records -> v2 shape (sets restored, defaults filled)."""
+    f = fc.new_flight(rec.get("ident", "?"))
+    for k, v in rec.items():
+        if k in SET_FIELDS:
+            f[k] = set(v or [])
+        elif k in f:
+            f[k] = v
+    # v1 records stored speed as m/s under "velocity"
+    if f.get("speed_kmh") is None and isinstance(rec.get("velocity"),
+                                                 (int, float)):
+        f["speed_kmh"] = rec["velocity"] * 3.6
+    return f
 
 
-def get_text(url, timeout=25):
-    req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read().decode("utf-8", "replace")
-
-
-def icao_to_iata(code):
-    m = {"DAAG": "ALG", "DABB": "AAE", "DAAB": "AAE", "DAOO": "ORN",
-         "DAAT": "TMR", "DAUZ": "CZL", "DABC": "BSK", "DAUH": "HRM",
-         "DAOR": "OGX", "DAUT": "TGR", "DAUE": "ELU", "DAAI": "IAM",
-         "DABD": "BJA", "DAON": "TLM", "DABS": "SIF", "DAUG": "GHA",
-         "DAOF": "TIN",
-         "LFPO": "ORY", "LFPG": "CDG", "LFLL": "LYS", "LFML": "MRS",
-         "OEMA": "MED", "OEJN": "JED", "LTFM": "IST", "HECA": "CAI",
-         "DTTA": "TUN", "GMMN": "CMN", "LEMD": "MAD", "LEBL": "BCN",
-         "LFQQ": "LIL", "LFBO": "TLS", "LFRS": "NTE", "LFMT": "MPL",
-         "EGLL": "LHR", "EDDF": "FRA", "LIRF": "FCO", "EBBR": "BRU",
-         "LSGG": "GVA", "LSZH": "ZRH", "CYYZ": "YYZ", "CYUL": "YUL",
-         "DTTJ": "DJE"}
-    return m.get(code, code or "؟")
-
-
-# ---------------- sources (per airport) ----------------
-
-def opensky_flights(icao):
-    now = int(time.time())
-    flights = {}
-    for api in ("arrival", "departure"):
-        url = (f"https://opensky-network.org/api/flights/{api}"
-               f"?airport={icao}&begin={now - 12 * 3600}&end={now}")
-        try:
-            for f in get_json(url):
-                ident = (f.get("callsign") or "").strip()
-                if not ident:
-                    continue
-                flights.setdefault(ident, {
-                    "ident": ident,
-                    "origin": icao_to_iata(f.get("estDepartureAirport")),
-                    "dest": icao_to_iata(f.get("estArrivalAirport")),
-                    "first_seen": f.get("firstSeen"),
-                    "last_seen": f.get("lastSeen"),
-                    "source": "opensky",
-                })
-        except Exception as e:
-            print(f"[opensky {icao} {api}] failed: {e}", file=sys.stderr)
-    return flights
-
-
-def opensky_live(lat, lon):
-    q = (f"lamin={lat - 0.45}&lomin={lon - 0.8}"
-         f"&lamax={lat + 0.45}&lomax={lon + 0.8}")
-    try:
-        data = get_json(f"https://opensky-network.org/api/states/all?{q}")
-    except Exception as e:
-        print(f"[opensky live {lat},{lon}] failed: {e}", file=sys.stderr)
-        return {}
+def serializable(rec):
     out = {}
-    for s in data.get("states") or []:
-        ident = (s[1] or "").strip()
-        if not ident:
+    for k, v in rec.items():
+        if k in SET_FIELDS:
+            out[k] = sorted(v or [])
+        elif k == "icao24":
             continue
-        out[ident] = {
-            "ident": ident,
-            "country": (s[2] or "").strip(),  # country name, NEVER an airport
-            "on_ground": bool(s[8]),
-            "altitude_m": s[7],
-            "lat": s[6], "lon": s[5], "velocity": s[9],
-            "source": "opensky-live",
-        }
+        else:
+            out[k] = v
     return out
 
-
-def fr24_board(iata, kind):
-    url = f"https://www.flightradar24.com/data/airports/{iata.lower()}/{kind}"
-    try:
-        html = get_text(url)
-    except Exception as e:
-        print(f"[fr24 {iata} {kind}] fetch failed: {e}", file=sys.stderr)
-        return {}
-    out = {}
-    for m in re.finditer(r'data-flight="([A-Z0-9]{2,3}\d{1,4})"', html):
-        out.setdefault(m.group(1), {"ident": m.group(1), "source": "fr24",
-                                    "board": kind})
-    for m in re.finditer(r'\b(AH|SV|AF|TK|QR|TU|AT)\s?(\d{3,4})\b', html):
-        ident = m.group(1) + m.group(2)
-        out.setdefault(ident, {"ident": ident, "source": "fr24",
-                               "board": kind})
-    print(f"[fr24 {iata} {kind}] found {len(out)} idents")
-    return out
-
-
-def fetch_airport(iata):
-    icao, lat, lon, _name = AIRPORTS[iata]
-    merged = {}
-    for src in (opensky_flights(icao), opensky_live(lat, lon)):
-        for ident, v in src.items():
-            merged.setdefault(ident, v)
-    for kind in ("arrivals", "departures"):
-        for ident, v in fr24_board(iata, kind).items():
-            merged.setdefault(ident, v)
-    return iata, merged
-
-
-def fr24_live_feed():
-    """FR24 live map feed (feed.js): one Algeria-wide box.
-
-    Public endpoint, no key — the same data the FR24 live map shows.
-    Each aircraft is a list: [lat, lon, track, alt_ft, speed_kts,
-    squawk, radar, type, reg, timestamp, origin, dest, flight,
-    on_ground(0/1), vspeed, callsign, ...]. Cloudflare may block some
-    IPs (it blocked our dev VM); the boards already work on GitHub
-    runners, so this is best-effort and never fails the run.
-    """
-    bounds = "18.9,37.5,-8.7,12.0"  # south,north,west,east — all Algeria
-    url = ("https://data-live.flightradar24.com/zones/fcgi/feed.js"
-           f"?bounds={bounds}&faa=1&satellite=1&mlat=1&flarm=1&adsb=1"
-           "&gnd=1&air=1&vehicles=1&estimated=1&maxage=14400"
-           "&gliders=1&stats=1")
-    try:
-        req = urllib.request.Request(
-            url, headers={**UA, "Referer": "https://www.flightradar24.com/"})
-        with urllib.request.urlopen(req, timeout=25) as r:
-            data = json.loads(r.read().decode("utf-8", "replace"))
-    except Exception as e:
-        print(f"[fr24 live] failed: {e}", file=sys.stderr)
-        return {}
-    out = {}
-    for key, v in data.items():
-        if not isinstance(v, list) or len(v) < 16:
-            continue
-        try:
-            flight = (str(v[12] or "").strip() or
-                      str(v[15] or "").strip())
-            if not flight:
-                continue
-            alt_ft = v[3] if isinstance(v[3], (int, float)) else None
-            spd = v[4] if isinstance(v[4], (int, float)) else None
-            out[flight] = {
-                "ident": flight,
-                "origin": (str(v[10] or "").strip() or None),
-                "dest": (str(v[11] or "").strip() or None),
-                "on_ground": (v[13] == 1),
-                "altitude_m": (alt_ft * 0.3048 if alt_ft is not None
-                               else None),
-                "lat": v[0], "lon": v[1],
-                "velocity": (spd * 0.514444 if spd is not None else None),
-                "source": "fr24-live",
-            }
-        except Exception:
-            continue
-    print(f"[fr24 live] found {len(out)} aircraft")
-    return out
-
-
-def adsb_lol_live():
-    """adsb.lol point feeds: live ADS-B near 4 regional hubs.
-
-    Free, no key, open source (api.adsb.lol). Returns callsign +
-    position + altitude + speed, but no origin/dest — those come from
-    OpenSky flights data when the callsign matches. Only confirms
-    airborne (alt > 1000 ft) or on-ground (alt < 300 ft and slow);
-    in between it only adds position, never a ground state.
-    """
-    points = [(36.69, 3.22), (35.63, -0.61), (36.82, 7.81), (22.81, 5.45)]
-    out = {}
-    for lat, lon in points:
-        url = f"https://api.adsb.lol/v2/point/{lat}/{lon}/200"
-        try:
-            data = get_json(url)
-        except Exception as e:
-            print(f"[adsb.lol {lat},{lon}] failed: {e}", file=sys.stderr)
-            continue
-        for a in data.get("ac") or []:
-            try:
-                ident = (a.get("flight") or "").strip()
-                if not ident:
-                    continue
-                alt_ft = a.get("alt_baro")
-                gs = a.get("gs")
-                entry = {"ident": ident, "lat": a.get("lat"),
-                         "lon": a.get("lon"),
-                         "velocity": (gs * 0.514444
-                                    if isinstance(gs, (int, float))
-                                    else None),
-                         "source": "adsb.lol"}
-                if isinstance(alt_ft, (int, float)):
-                    entry["altitude_m"] = alt_ft * 0.3048
-                    if alt_ft > 1000:
-                        entry["on_ground"] = False
-                    elif alt_ft < 300 and isinstance(gs, (int, float)) \
-                            and gs < 60:
-                        entry["on_ground"] = True
-                out.setdefault(ident, entry)
-            except Exception:
-                continue
-    print(f"[adsb.lol] found {len(out)} aircraft")
-    return out
-
-
-# ---------------- state / alerts ----------------
 
 def load_state():
     try:
-        with open(STATE_FILE, encoding="utf-8") as f:
-            return json.load(f)
+        with open(STATE_FILE, encoding="utf-8") as fh:
+            raw = json.load(fh)
     except Exception:
         return {"airports": {}, "alerted": []}
+    airports = {}
+    for iata, flights in (raw.get("airports") or {}).items():
+        airports[iata] = {ident: normalize_record(rec)
+                          for ident, rec in flights.items()}
+    # very old v1 layout: top-level "flights" dict
+    if not airports and raw.get("flights"):
+        for ident, rec in raw["flights"].items():
+            dest = rec.get("dest")
+            if dest in fc.AIRPORTS:
+                airports.setdefault(dest, {})[ident] = normalize_record(rec)
+    return {"airports": airports,
+            "alerted": list(raw.get("alerted") or []),
+            "last_run": raw.get("last_run")}
 
 
 def save_state(state):
-    with open(STATE_FILE, "w", encoding="utf-8") as f:
-        json.dump(state, f, ensure_ascii=False, indent=2, sort_keys=True)
+    data = {
+        "airports": {iata: {ident: serializable(rec)
+                            for ident, rec in flights.items()}
+                     for iata, flights in state["airports"].items()},
+        "alerted": sorted(set(state["alerted"]))[-2000:],
+        "last_run": state["last_run"],
+    }
+    with open(STATE_FILE, "w", encoding="utf-8") as fh:
+        json.dump(data, fh, ensure_ascii=False, indent=2, sort_keys=True)
 
 
-def send_telegram(text):
-    """Telegram Bot API.
-
-    Sends to every chat in TELEGRAM_CHAT_ID (comma-separated when more
-    than one destination, e.g. your DM plus a channel: the channel id
-    starts with -100). No phone number, no QR, no per-chat limit.
-    """
+def send_telegram(text, chat_id):
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "")
-    chats = os.environ.get("TELEGRAM_CHAT_ID", "")
-    if not token or not chats:
+    if not token or not chat_id:
         print("[telegram] no sender configured — alert NOT sent:", text)
         return False
-    ok = True
-    for chat_id in [c.strip() for c in chats.split(",") if c.strip()]:
-        url = f"https://api.telegram.org/bot{token}/sendMessage"
-        payload = json.dumps(
-            {"chat_id": chat_id, "text": text}).encode("utf-8")
-        req = urllib.request.Request(
-            url, data=payload,
-            headers={"Content-Type": "application/json", **UA})
-        try:
-            print(f"[telegram -> {chat_id}] sending:", text)
-            with urllib.request.urlopen(req, timeout=25) as r:
-                print(r.read().decode("utf-8", "replace")[:200])
-        except Exception as e:
-            print(f"[telegram -> {chat_id}] failed: {e}",
-                  file=sys.stderr)
-            ok = False
-    return ok
+    url = f"https://api.telegram.org/bot{token}/sendMessage"
+    payload = json.dumps({"chat_id": str(chat_id), "text": text}).encode()
+    req = urllib.request.Request(
+        url, data=payload,
+        headers={"Content-Type": "application/json", **fc.UA})
+    try:
+        with urllib.request.urlopen(req, timeout=25) as r:
+            print(f"[telegram -> {chat_id}] sent:",
+                  r.read().decode("utf-8", "replace")[:120])
+        return True
+    except Exception as e:
+        print(f"[telegram -> {chat_id}] failed: {e}", file=sys.stderr)
+        return False
 
 
-def eta_minutes(lat, lon, velocity, t_lat, t_lon):
-    if lat is None or lon is None or not velocity:
-        return None
-    dlat = math.radians(t_lat - lat)
-    dlon = math.radians(t_lon - lon)
-    a = (math.sin(dlat / 2) ** 2 + math.cos(math.radians(lat))
-         * math.cos(math.radians(t_lat)) * math.sin(dlon / 2) ** 2)
-    dist_km = 6371 * 2 * math.asin(math.sqrt(a))
-    return dist_km * 1000 / velocity / 60
+def format_alert(kind, ident, f, iata, cfg):
+    """Agreed short wording, plus an optional confirmed-detail line."""
+    o_name = fc.city(f.get("origin"))
+    d_name = fc.city(f.get("dest"))
+    aname = fc.AIRPORTS[iata][3]
+    t = fc.now_hhmm()
+    dep_t = fmt_hhmm(f.get("dep_time")) or t
+    if kind == "departure":
+        if f.get("origin") == iata:
+            text = (f"إنطلاق رحلة {ident} من {o_name} إلى {d_name} "
+                    f"على {dep_t}")
+        else:
+            text = (f"الآن خروج رحلة {ident} من {o_name} إلى {d_name} "
+                    f"على {dep_t}")
+    elif kind == "arrival":
+        text = f"وصلت رحلة {ident} إلى {aname} الآن"
+    else:  # eta10
+        mins = max(5, round((f.get("_eta") or 10) / 5) * 5)
+        text = (f"بقي {mins} دقائق على وصول رحلة {ident} "
+                f"من {o_name} إلى {aname}.")
+    if cfg.get("detail") == "full":
+        line = fc.detail_line(f, show_speed=cfg.get("show_speed", True),
+                              show_aircraft=cfg.get("show_aircraft", True))
+        if line:
+            text = text + "\n" + line
+    return text
 
 
 def main():
-    wanted = os.environ.get("AIRPORTS", ",".join(AIRPORTS)).split(",")
-    wanted = [w.strip().upper() for w in wanted if w.strip().upper() in AIRPORTS]
+    cfg_all = st.load_settings()
+    chat_ids = [c.strip() for c in
+                os.environ.get("TELEGRAM_CHAT_ID", "").split(",")
+                if c.strip()]
+    # No chats configured: fall back to defaults (alerts printed only).
+    per_chat = {c: st.get_chat_settings(cfg_all, c) for c in chat_ids} \
+        or {"": dict(st.DEFAULTS)}
+    wanted = sorted({a for cfg in per_chat.values()
+                     for a in cfg.get("airports", [])})
+    wanted = [w for w in wanted if w in fc.AIRPORTS] or ["AAE"]
+
     state = load_state()
-    known_all = state.get("airports", {})
-    alerted = set(state.get("alerted", []))
+    known_all = state["airports"]
+    alerted = set(state["alerted"])
     now = int(time.time())
     first_run = not state.get("last_run")
+    today = datetime.datetime.now(ALGIERS).strftime("%Y-%m-%d")
 
-    with ThreadPoolExecutor(max_workers=8) as ex:
-        results = dict(ex.map(fetch_airport, wanted))
+    results = fc.fetch_live_all(wanted)
 
-    # Global live feeds, fetched once and merged into every airport
-    # they touch: FR24 live (has origin/dest) and adsb.lol (position
-    # only — merges by callsign or by proximity to the airport).
-    live = {}
-    for src in (fr24_live_feed(), adsb_lol_live()):
-        for ident, v in src.items():
-            live.setdefault(ident, v)
+    # events: (kind, iata, ident, flight) — kind in departure/arrival/eta10
+    events = []
     for iata, merged in results.items():
-        _icao, lat, lon, _an = AIRPORTS[iata]
-        for ident, v in live.items():
-            if v.get("origin") == iata or v.get("dest") == iata:
-                merged.setdefault(ident, v)
-            elif ident in merged:
-                cur = merged[ident]
-                for k in ("on_ground", "altitude_m", "lat", "lon",
-                          "velocity"):
-                    if v.get(k) is not None and cur.get(k) is None:
-                        cur[k] = v[k]
-            elif (v.get("lat") is not None
-                    and abs(v["lat"] - lat) < 0.5
-                    and abs(v["lon"] - lon) < 0.8):
-                merged.setdefault(ident, v)
-
-    alerts = []
-    for iata, merged in results.items():
-        _icao, lat, lon, aname = AIRPORTS[iata]
+        _icao, lat, lon, aname = fc.AIRPORTS[iata]
         known = known_all.setdefault(iata, {})
         for ident, f in merged.items():
             prev = known.get(ident)
-            # Only real airport codes count as origin/dest (never a country
-            # name from live traffic, never "؟"). Unknown = no alert.
             origin = f.get("origin") or (prev or {}).get("origin")
             dest = f.get("dest") or (prev or {}).get("dest")
-            o_name, d_name = city(origin), city(dest)
-            t = now_hhmm()
+            f["origin"], f["dest"] = origin, dest
+            o_name, d_name = fc.city(origin), fc.city(dest)
+            if not o_name or not d_name:
+                known[ident] = {**f, "last_seen": now}
+                continue
             if prev is None:
-                # NEW — but already flying: first sighting of an active
-                # flight. The takeoff happened far from this airport's
-                # live box (e.g. TMR->AAE), so the ground->air transition
-                # was never seen. Use OpenSky firstSeen as the departure
-                # signal: seen within the last 45 min = just departed.
                 fs = f.get("first_seen")
                 ls = f.get("last_seen")
                 active_now = (f.get("on_ground") is False
                               or (ls and now - ls <= 15 * 60))
-                if (fs and now - fs <= 45 * 60 and o_name and d_name
-                        and active_now):
-                    dep_t = time.strftime(
-                        "%H:%M", time.localtime(fs))
-                    if origin == iata:
-                        alerts.append(f"إنطلاق رحلة {ident} من {o_name} "
-                                      f"إلى {d_name} على {dep_t}")
-                    elif dest == iata:
-                        alerts.append(f"الآن خروج رحلة {ident} من {o_name} "
-                                      f"إلى {d_name} على {dep_t}")
-                # NEW — but already on the ground at this airport and
-                # recently active: it just landed (ADS-B still on after
-                # touchdown). Position must be near the airport.
+                # New + already flying, departed recently (live evidence).
+                if (fs and now - fs <= 45 * 60 and active_now):
+                    if not f.get("dep_time"):
+                        f["dep_time"] = fs
+                        f["dep_sources"] = {"opensky"}
+                    events.append(("departure", iata, ident, f))
+                # New + on the ground at this airport, recently active.
                 elif (f.get("on_ground") is True and dest == iata
                         and f.get("lat") is not None
                         and abs(f["lat"] - lat) < 0.15
-                        and abs(f["lon"] - lon) < 0.2):
-                    ls = f.get("last_seen")
-                    if ls and now - ls <= 30 * 60:
-                        alerts.append(f"وصلت رحلة {ident} إلى {aname} الآن")
-                # otherwise: new flight enters state silently, NO alert.
+                        and abs(f["lon"] - lon) < 0.2
+                        and ls and now - ls <= 30 * 60):
+                    events.append(("arrival", iata, ident, f))
             elif (f.get("on_ground") is False
-                    and prev.get("on_ground") is True
-                    and o_name and d_name):
-                # Takeoff. Two wordings, as the user wrote them:
-                # leaving a watched airport = "إنطلاق رحلة ..."
-                # leaving elsewhere toward a watched airport = "الآن خروج ..."
-                if origin == iata:
-                    alerts.append(f"إنطلاق رحلة {ident} من {o_name} "
-                                  f"إلى {d_name} على {t}")
-                elif dest == iata:
-                    alerts.append(f"الآن خروج رحلة {ident} من {o_name} "
-                                  f"إلى {d_name} على {t}")
+                    and prev.get("on_ground") is True):
+                events.append(("departure", iata, ident, f))
             elif (f.get("on_ground") is True
                     and prev.get("on_ground") is False
                     and dest == iata):
-                alerts.append(f"وصلت رحلة {ident} إلى {aname} الآن")
+                events.append(("arrival", iata, ident, f))
             known[ident] = {**f, "last_seen": now}
         # ETA alerts: airborne, low, heading for this airport.
         for ident, f in merged.items():
             if (f.get("on_ground") is False and f.get("lat") is not None
-                    and (f.get("altitude_m") or 99999) < 6000):
-                eta = eta_minutes(f["lat"], f["lon"], f.get("velocity"),
-                                  lat, lon)
+                    and (f.get("altitude_m") or 99999) < 6000
+                    and f.get("dest") == iata):
+                eta = fc.eta_minutes(f["lat"], f["lon"],
+                                     f.get("speed_kmh"), lat, lon)
                 if eta is not None and eta <= 12:
-                    key = f"eta10-{iata}-{ident}"
-                    if key not in alerted:
-                        o_name = city(f.get("origin"))
-                        if o_name:
-                            mins = max(5, round(eta / 5) * 5)
-                            alerts.append(
-                                f"بقي {mins} دقائق على وصول رحلة {ident} "
-                                f"من {o_name} إلى {aname}.")
-                            alerted.add(key)
+                    f["_eta"] = eta
+                    events.append(("eta10", iata, ident, f))
         known_all[iata] = {k: v for k, v in known.items()
                            if now - v.get("last_seen", 0) < 6 * 3600}
 
-    fresh = []
-    for a in alerts:
-        if a not in alerted:
-            fresh.append(a)
-            alerted.add(a)
-    if first_run:
-        print(f"first run: baseline of "
-              f"{sum(len(v) for v in results.values())} flights, no alerts")
-        fresh = []
     sent = 0
-    for a in fresh:
-        if send_telegram(a):
-            sent += 1
+    prepared = 0
+    for kind, iata, ident, f in events:
+        for chat_id, cfg in per_chat.items():
+            if iata not in cfg.get("airports", []):
+                continue
+            if not cfg.get("alerts", {}).get(kind, True):
+                continue
+            key = f"{kind}-{iata}-{ident}-{today}"
+            if kind == "eta10":
+                key = f"eta10-{chat_id}-{iata}-{ident}"
+            if key in alerted:
+                continue
+            prepared += 1
+            text = format_alert(kind, ident, f, iata, cfg)
+            if first_run:
+                alerted.add(key)
+                continue
+            if chat_id and send_telegram(text, chat_id):
+                sent += 1
+            elif not chat_id:
+                print("[dry-run]", text)
+            alerted.add(key)
 
     state["airports"] = known_all
-    state["alerted"] = sorted(alerted)[-1000:]
+    state["alerted"] = sorted(alerted)[-2000:]
     state["last_run"] = now
     save_state(state)
-    print(f"done: {sum(len(v) for v in results.values())} flights merged "
-          f"across {len(results)} airports, {sent} alerts actually sent "
-          f"({len(fresh)} prepared)")
+    total = sum(len(v) for v in results.values())
+    print(f"done: {total} flights merged across {len(results)} airports, "
+          f"{sent} alerts sent ({prepared} prepared, "
+          f"first_run={first_run})")
 
 
 if __name__ == "__main__":
