@@ -1,45 +1,44 @@
 services:
-  # Free Render web service running the Telegram MENU bot (bot.py).
-  # The flight CHECKER keeps running on GitHub Actions every 30 min;
-  # this service only answers menu taps (/start, airport choice...) and
-  # pushes settings.json back to GitHub so the checker applies them.
-  #
-  # Free tier notes (honest): a free web service sleeps after ~15 min
-  # with no incoming traffic. Telegram webhooks wake it up, so the
-  # first tap after a sleep takes ~30-60s (cold start), then it stays
-  # warm while workers use it. Alerts themselves never sleep — they
-  # come from GitHub Actions, not from here.
-  #
-  # Setup (5 minutes, in the Render dashboard):
-  #   1. New + -> Web Service -> connect this repo.
-  #   2. Environment: Python 3. Build command: (empty — stdlib only).
-  #      Start command: python3 bot.py --webhook
-  #   3. Environment variables:
-  #        TELEGRAM_BOT_TOKEN = <token from @BotFather>
-  #        PUBLIC_URL         = https://<your-service>.onrender.com
-  #        GITHUB_TOKEN       = <classic PAT, repo scope> (settings sync)
-  #        GITHUB_REPO        = koreaone10-del/annaba-flight-bot
-  #        TELEGRAM_WEBHOOK_SECRET = <any random string> (optional)
-  #   4. Deploy. Open the service URL once — it must answer 200.
-  #   5. In Telegram, send /start to the bot and tap the menu.
-  #
-  # Alternative without Render: run polling on any always-on machine
-  # (PC, Raspberry Pi):  TELEGRAM_BOT_TOKEN=... python3 bot.py
-  - type: web
-    name: annaba-flight-bot-menu
-    runtime: python
-    plan: free
-    buildCommand: ""
-    startCommand: python3 bot.py --webhook
-    envVars:
-      - key: TELEGRAM_BOT_TOKEN
-        sync: false
-      - key: PUBLIC_URL
-        sync: false
-      - key: GITHUB_TOKEN
-        sync: false
-      - key: GITHUB_REPO
-        value: koreaone10-del/annaba-flight-bot
-      - key: TELEGRAM_WEBHOOK_SECRET
-        sync: false
-        generateValue: true
+    # Free Render web service running the Telegram MENU bot (bot.py).
+    # The flight CHECKER keeps running on GitHub Actions every 30 min;
+    # this service only answers menu taps (/start, airport choice...) and
+    # pushes settings.json back to GitHub so the checker applies them.
+    #
+    # Free tier notes (honest): a free web service sleeps after ~15 min
+    # with no incoming traffic. Telegram webhooks wake it up, so the
+    # first tap after a sleep takes ~30-60s (cold start), then it stays
+    # warm while workers use it. Alerts themselves never sleep — they
+    # come from GitHub Actions, not from here.
+    #
+    # Setup (5 minutes, in the Render dashboard):
+    #   1. New + -> Web Service -> connect this repo.
+    #   2. Environment: Python 3. Build command: (empty — stdlib only).
+    #      Start command: python3 bot.py --webhook
+    #   3. Environment variables:
+    #        TELEGRAM_BOT_TOKEN = <token from @BotFather>
+    #        PUBLIC_URL         = https://<your-service>.onrender.com
+    #        GITHUB_TOKEN       = <classic PAT, repo scope> (settings sync)
+    #        GITHUB_REPO        = koreaone10-del/annaba-flight-bot
+    #        TELEGRAM_WEBHOOK_SECRET = <any random string> (optional)
+    #   4. Deploy. Open the service URL once — it must answer 200.
+    #   5. In Telegram, send /start to the bot and tap the menu.
+    #
+    # Alternative without Render: run polling on any always-on machine
+    # (PC, Raspberry Pi):  TELEGRAM_BOT_TOKEN=... python3 bot.py
+    - type: web
+      name: annaba-flight-bot-menu
+      runtime: python
+      plan: free
+      buildCommand: ""
+      startCommand: python3 bot.py --webhook
+      envVars:
+        - key: TELEGRAM_BOT_TOKEN
+          sync: false
+        - key: PUBLIC_URL
+          sync: false
+        - key: GITHUB_TOKEN
+          sync: false
+        - key: GITHUB_REPO
+          value: koreaone10-del/annaba-flight-bot
+        - key: TELEGRAM_WEBHOOK_SECRET
+          generateValue: true
