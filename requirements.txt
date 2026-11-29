@@ -1,0 +1,6 @@
+# Stdlib only — no dependencies to install.
+# (Deliberately empty: the bot uses only Python's standard library,
+# so it runs on GitHub Actions, Render free, or a Raspberry Pi
+# with nothing to pip install.)
+
+
