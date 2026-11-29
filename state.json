@@ -1,1585 +1,3248 @@
 {
   "airports": {
     "AAE": {
-      "@@@@@@@@": {
-        "altitude_m": 10668.0,
-        "ident": "@@@@@@@@",
-        "last_seen": 1795908450,
-        "lat": 36.433914,
-        "lon": 7.868786,
-        "on_ground": false,
-        "source": "adsb.lol",
-        "velocity": 262.4693288
+      "AH1145": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH1145",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH1144": {
-        "board": "departures",
-        "ident": "AH1144",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH1157": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH1157",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH1150": {
-        "board": "departures",
-        "ident": "AH1150",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH3020": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH3020",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH1151": {
-        "board": "arrivals",
-        "ident": "AH1151",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH3021": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH3021",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH1156": {
-        "board": "departures",
-        "ident": "AH1156",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6006": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6006",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6005": {
-        "board": "departures",
-        "ident": "AH6005",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6009": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6009",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6008": {
-        "board": "arrivals",
-        "ident": "AH6008",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "QR6514": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "QR6514",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6165": {
-        "board": "arrivals",
-        "ident": "AH6165",
-        "last_seen": 1795908450,
-        "source": "fr24"
+      "TK8664": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "TK8664",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6170": {
-        "board": "arrivals",
-        "ident": "AH6170",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH6171": {
-        "board": "departures",
-        "ident": "AH6171",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH6174": {
-        "board": "arrivals",
-        "ident": "AH6174",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH6175": {
-        "board": "departures",
-        "ident": "AH6175",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "QTR1E": {
-        "altitude_m": 10965.18,
-        "ident": "QTR1E",
-        "last_seen": 1795924448,
-        "lat": 37.056326,
-        "lon": 7.916903,
-        "on_ground": false,
-        "source": "adsb.lol",
-        "velocity": 231.4998
+      "TK8665": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "TK8665",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       }
     },
     "ALG": {
-      "AF1055": {
-        "board": "departures",
-        "ident": "AF1055",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AF1054": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AF1054",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AF1554": {
-        "board": "arrivals",
-        "ident": "AF1554",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AF1655": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AF1655",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AF1555": {
-        "board": "departures",
-        "ident": "AF1555",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH1005": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH1005",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AF1654": {
-        "board": "arrivals",
-        "ident": "AF1654",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH1007": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH1007",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AF1854": {
-        "board": "arrivals",
-        "ident": "AF1854",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH1008": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH1008",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AF1855": {
-        "board": "departures",
-        "ident": "AF1855",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH1013": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH1013",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH1000": {
-        "board": "departures",
-        "ident": "AH1000",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH1021": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH1021",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH1001": {
-        "board": "arrivals",
-        "ident": "AH1001",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH1071": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH1071",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH1002": {
-        "board": "departures",
-        "ident": "AH1002",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH1173": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH1173",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH1003": {
-        "board": "arrivals",
-        "ident": "AH1003",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH1191": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH1191",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH1004": {
-        "board": "departures",
-        "ident": "AH1004",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH1215": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH1215",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH1006": {
-        "board": "departures",
-        "ident": "AH1006",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH1230": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH1230",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH1009": {
-        "board": "arrivals",
-        "ident": "AH1009",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH2001": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH2001",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH1010": {
-        "board": "departures",
-        "ident": "AH1010",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH2004": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH2004",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH1011": {
-        "board": "arrivals",
-        "ident": "AH1011",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH2005": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH2005",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH1012": {
-        "board": "departures",
-        "ident": "AH1012",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH1020": {
-        "board": "departures",
-        "ident": "AH1020",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH1022": {
-        "board": "departures",
-        "ident": "AH1022",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH1023": {
-        "board": "arrivals",
-        "ident": "AH1023",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH1025": {
-        "board": "arrivals",
-        "ident": "AH1025",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH1036": {
-        "board": "departures",
-        "ident": "AH1036",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH1037": {
-        "board": "arrivals",
-        "ident": "AH1037",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH1040": {
-        "board": "departures",
-        "ident": "AH1040",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH1041": {
-        "board": "arrivals",
-        "ident": "AH1041",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH1044": {
-        "board": "departures",
-        "ident": "AH1044",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH1070": {
-        "board": "departures",
-        "ident": "AH1070",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH1172": {
-        "board": "departures",
-        "ident": "AH1172",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH1190": {
-        "board": "departures",
-        "ident": "AH1190",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH1214": {
-        "board": "departures",
-        "ident": "AH1214",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH1224": {
-        "board": "departures",
-        "ident": "AH1224",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH1225": {
-        "board": "arrivals",
-        "ident": "AH1225",
-        "last_seen": 1795908450,
-        "source": "fr24"
-      },
-      "AH1231": {
-        "board": "arrivals",
-        "ident": "AH1231",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH2006": {
-        "board": "departures",
-        "ident": "AH2006",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH2007": {
-        "board": "arrivals",
-        "ident": "AH2007",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH2014": {
-        "board": "departures",
-        "ident": "AH2014",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH2026": {
-        "board": "departures",
-        "ident": "AH2026",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH2027": {
-        "board": "arrivals",
-        "ident": "AH2027",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH2015": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH2015",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
       "AH2028": {
-        "board": "departures",
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
         "ident": "AH2028",
-        "last_seen": 1795924448,
-        "source": "fr24"
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH2054": {
-        "board": "departures",
-        "ident": "AH2054",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH2055": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH2055",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH2070": {
-        "board": "departures",
-        "ident": "AH2070",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH2072": {
-        "board": "departures",
-        "ident": "AH2072",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH2073": {
-        "board": "arrivals",
-        "ident": "AH2073",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH2200": {
-        "board": "departures",
-        "ident": "AH2200",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH2700": {
-        "board": "departures",
-        "ident": "AH2700",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH2201": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH2201",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
       "AH2701": {
-        "board": "arrivals",
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
         "ident": "AH2701",
-        "last_seen": 1795924448,
-        "source": "fr24"
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH3016": {
-        "board": "departures",
-        "ident": "AH3016",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH3004": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH3004",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH3019": {
-        "board": "arrivals",
-        "ident": "AH3019",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH3005": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH3005",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH3060": {
-        "board": "departures",
-        "ident": "AH3060",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH3014": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH3014",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH3083": {
-        "board": "arrivals",
-        "ident": "AH3083",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH3015": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH3015",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH3201": {
-        "board": "arrivals",
-        "ident": "AH3201",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH3017": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH3017",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH3901": {
-        "board": "arrivals",
-        "ident": "AH3901",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH3018": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH3018",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH3904": {
-        "board": "departures",
-        "ident": "AH3904",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH304": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH304",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH3909": {
-        "board": "arrivals",
-        "ident": "AH3909",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH3156": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH3156",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH3922": {
-        "board": "departures",
-        "ident": "AH3922",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH3200": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH3200",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH3923": {
-        "board": "arrivals",
-        "ident": "AH3923",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH3906": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH3906",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH4000": {
-        "board": "departures",
-        "ident": "AH4000",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH3907": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH3907",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH4001": {
-        "board": "arrivals",
-        "ident": "AH4001",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH3908": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH3908",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH4015": {
-        "board": "arrivals",
-        "ident": "AH4015",
-        "last_seen": 1795908450,
-        "source": "fr24"
+      "AH4003": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH4003",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH4076": {
-        "board": "departures",
-        "ident": "AH4076",
-        "last_seen": 1795908450,
-        "source": "fr24"
+      "AH4036": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH4036",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH4077": {
-        "board": "arrivals",
-        "ident": "AH4077",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH4037": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH4037",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH4900": {
-        "board": "departures",
-        "ident": "AH4900",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH4078": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH4078",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH4901": {
-        "board": "arrivals",
-        "ident": "AH4901",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH4350": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH4350",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH5011": {
-        "board": "arrivals",
-        "ident": "AH5011",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH4912": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH4912",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH5361": {
-        "board": "arrivals",
-        "ident": "AH5361",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH4913": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH4913",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH5391": {
-        "board": "arrivals",
-        "ident": "AH5391",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH5010": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH5010",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6005": {
-        "board": "arrivals",
-        "ident": "AH6005",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH5040": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH5040",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6008": {
-        "board": "departures",
-        "ident": "AH6008",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH5348": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH5348",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6027": {
-        "board": "arrivals",
-        "ident": "AH6027",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH5358": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH5358",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6032": {
-        "board": "departures",
-        "ident": "AH6032",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH5360": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH5360",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6033": {
-        "board": "arrivals",
-        "ident": "AH6033",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH5371": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH5371",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6040": {
-        "board": "departures",
-        "ident": "AH6040",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6006": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6006",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6050": {
-        "board": "departures",
-        "ident": "AH6050",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6009": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6009",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6052": {
-        "board": "departures",
-        "ident": "AH6052",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6026": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6026",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6053": {
-        "board": "arrivals",
-        "ident": "AH6053",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6041": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6041",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6058": {
-        "board": "departures",
-        "ident": "AH6058",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6059": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6059",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6070": {
-        "board": "departures",
-        "ident": "AH6070",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6106": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6106",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6071": {
-        "board": "arrivals",
-        "ident": "AH6071",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6111": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6111",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6118": {
-        "board": "departures",
-        "ident": "AH6118",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6120": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6120",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6141": {
-        "board": "arrivals",
-        "ident": "AH6141",
-        "last_seen": 1795908450,
-        "source": "fr24"
+      "AH6121": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6121",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
+      },
+      "AH6136": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6136",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
+      },
+      "AH6137": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6137",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
+      },
+      "AH6142": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6142",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
       "AH6143": {
-        "board": "arrivals",
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
         "ident": "AH6143",
-        "last_seen": 1795908450,
-        "source": "fr24"
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6147": {
-        "board": "arrivals",
-        "ident": "AH6147",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6145": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6145",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6170": {
-        "board": "departures",
-        "ident": "AH6170",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6146": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6146",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6171": {
-        "board": "arrivals",
-        "ident": "AH6171",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6160": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6160",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6174": {
-        "board": "departures",
-        "ident": "AH6174",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6161": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6161",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6175": {
-        "board": "arrivals",
-        "ident": "AH6175",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6194": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6194",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6180": {
-        "board": "departures",
-        "ident": "AH6180",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6195": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6195",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6181": {
-        "board": "arrivals",
-        "ident": "AH6181",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6202": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6202",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6182": {
-        "board": "departures",
-        "ident": "AH6182",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6203": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6203",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6183": {
-        "board": "arrivals",
-        "ident": "AH6183",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6226": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6226",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6190": {
-        "board": "departures",
-        "ident": "AH6190",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6227": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6227",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6191": {
-        "board": "arrivals",
-        "ident": "AH6191",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6232": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6232",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6192": {
-        "board": "departures",
-        "ident": "AH6192",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6240": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6240",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6193": {
-        "board": "arrivals",
-        "ident": "AH6193",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6253": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6253",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6201": {
-        "board": "arrivals",
-        "ident": "AH6201",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH6225": {
-        "board": "arrivals",
-        "ident": "AH6225",
-        "last_seen": 1795908450,
-        "source": "fr24"
-      },
-      "AH6238": {
-        "board": "arrivals",
-        "ident": "AH6238",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH6252": {
-        "board": "departures",
-        "ident": "AH6252",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH6266": {
-        "board": "departures",
-        "ident": "AH6266",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH6267": {
-        "board": "arrivals",
-        "ident": "AH6267",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH6276": {
-        "board": "departures",
-        "ident": "AH6276",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH6277": {
-        "board": "arrivals",
-        "ident": "AH6277",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH6292": {
-        "board": "arrivals",
-        "ident": "AH6292",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6294": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6294",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
       "AH6295": {
-        "board": "arrivals",
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
         "ident": "AH6295",
-        "last_seen": 1795908450,
-        "source": "fr24"
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6521": {
-        "board": "arrivals",
-        "ident": "AH6521",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6296": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6296",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6573": {
-        "board": "arrivals",
-        "ident": "AH6573",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6297": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6297",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6752": {
-        "board": "departures",
-        "ident": "AH6752",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6456": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6456",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6753": {
-        "board": "arrivals",
-        "ident": "AH6753",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6531": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6531",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6780": {
-        "board": "departures",
-        "ident": "AH6780",
-        "last_seen": 1795908450,
-        "source": "fr24"
+      "AH6551": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6551",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "QR1379": {
-        "board": "arrivals",
-        "ident": "QR1379",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "QR1435": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "QR1435",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "QR1380": {
-        "board": "departures",
-        "ident": "QR1380",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "QR1436": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "QR1436",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "QR3770": {
-        "board": "departures",
-        "ident": "QR3770",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "QR4936": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "QR4936",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "QR4694": {
-        "board": "arrivals",
-        "ident": "QR4694",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "QR4943": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "QR4943",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "QR4937": {
-        "board": "arrivals",
-        "ident": "QR4937",
-        "last_seen": 1795908450,
-        "source": "fr24"
+      "QR4945": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "QR4945",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "QR4940": {
-        "board": "departures",
-        "ident": "QR4940",
-        "last_seen": 1795908450,
-        "source": "fr24"
+      "QR6501": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "QR6501",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "QR4944": {
-        "board": "arrivals",
-        "ident": "QR4944",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "QR6502": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "QR6502",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "QR6503": {
-        "board": "arrivals",
-        "ident": "QR6503",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "QR6504": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "QR6504",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "QR6506": {
-        "board": "arrivals",
-        "ident": "QR6506",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "QR6505": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "QR6505",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "QR6508": {
-        "board": "arrivals",
-        "ident": "QR6508",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "QR6512": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "QR6512",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "QR6515": {
-        "board": "arrivals",
-        "ident": "QR6515",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "SV338": {
-        "board": "departures",
-        "ident": "SV338",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "SV339": {
-        "board": "arrivals",
-        "ident": "SV339",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "SV340": {
-        "board": "departures",
-        "ident": "SV340",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "SV341": {
-        "board": "arrivals",
-        "ident": "SV341",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "TK6419": {
-        "board": "arrivals",
-        "ident": "TK6419",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "QR6514": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "QR6514",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
       "TK6437": {
-        "board": "arrivals",
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
         "ident": "TK6437",
-        "last_seen": 1795924448,
-        "source": "fr24"
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "TK651": {
-        "board": "arrivals",
-        "ident": "TK651",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "TK654": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "TK654",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "TK652": {
-        "board": "departures",
-        "ident": "TK652",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "TK655": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "TK655",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "TK653": {
-        "board": "arrivals",
-        "ident": "TK653",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "TK656": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "TK656",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "TK851": {
-        "board": "arrivals",
-        "ident": "TK851",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "TK8671": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "TK8671",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "TK852": {
-        "board": "departures",
-        "ident": "TK852",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "TK8672": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "TK8672",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "TK8670": {
-        "board": "departures",
-        "ident": "TK8670",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "TK9592": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "TK9592",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "TK8673": {
-        "board": "arrivals",
-        "ident": "TK8673",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "TK9593": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "TK9593",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       }
     },
     "BJA": {
-      "AH1112": {
-        "board": "departures",
-        "ident": "AH1112",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH1197": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH1197",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH1113": {
-        "board": "arrivals",
-        "ident": "AH1113",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH1138": {
-        "board": "departures",
-        "ident": "AH1138",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH1139": {
-        "board": "arrivals",
-        "ident": "AH1139",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH1196": {
-        "board": "departures",
-        "ident": "AH1196",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH6050": {
-        "board": "arrivals",
-        "ident": "AH6050",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH6052": {
-        "board": "arrivals",
-        "ident": "AH6052",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH6053": {
-        "board": "departures",
-        "ident": "AH6053",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "WMT2PM": {
-        "altitude_m": 11170.92,
-        "ident": "WMT2PM",
-        "last_seen": 1795908450,
-        "lat": 37.185881,
-        "lon": 5.201847,
+      "DAH4002": {
+        "ac_type": "B736",
+        "altitude_m": 9448.8,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "DAH4002",
+        "last_seen": 1795971084,
+        "lat": 36.7495,
+        "lon": 5.6277,
         "on_ground": false,
-        "source": "adsb.lol",
-        "velocity": 237.21012840000003
+        "origin": null,
+        "reg": "7T-VJU",
+        "reg_sources": [
+          "adsb.lol"
+        ],
+        "sources": [
+          "adsb.lol",
+          "opensky-live"
+        ],
+        "speed_kmh": 884.4119999999999,
+        "type_sources": [
+          "adsb.lol"
+        ]
       },
-      "WZZ4435": {
-        "altitude_m": 10058.4,
-        "ident": "WZZ4435",
-        "last_seen": 1795908450,
-        "lat": 37.196774,
-        "lon": 5.241374,
+      "THY5YE": {
+        "ac_type": null,
+        "altitude_m": 10668,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "THY5YE",
+        "last_seen": 1795971084,
+        "lat": 36.6712,
+        "lon": 4.623,
         "on_ground": false,
-        "source": "adsb.lol",
-        "velocity": 225.78947159999998
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "opensky-live"
+        ],
+        "speed_kmh": 882.792,
+        "type_sources": []
       }
     },
     "BSK": {
       "AH1258": {
-        "board": "departures",
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
         "ident": "AH1258",
-        "last_seen": 1795924448,
-        "source": "fr24"
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
       "AH1259": {
-        "board": "arrivals",
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
         "ident": "AH1259",
-        "last_seen": 1795924448,
-        "source": "fr24"
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
       "AH6040": {
-        "board": "arrivals",
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
         "ident": "AH6040",
-        "last_seen": 1795924448,
-        "source": "fr24"
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
+      },
+      "AH6041": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6041",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       }
     },
     "CZL": {
-      "AH1122": {
-        "board": "departures",
-        "ident": "AH1122",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH1123": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH1123",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH1426": {
-        "board": "departures",
-        "ident": "AH1426",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH1461": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH1461",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH1427": {
-        "board": "arrivals",
-        "ident": "AH1427",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH4311": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH4311",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH1460": {
-        "board": "departures",
-        "ident": "AH1460",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6026": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6026",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH3023": {
-        "board": "arrivals",
-        "ident": "AH3023",
-        "last_seen": 1795908450,
-        "source": "fr24"
+      "AH6194": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6194",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH305": {
-        "board": "arrivals",
-        "ident": "AH305",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6195": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6195",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6027": {
-        "board": "departures",
-        "ident": "AH6027",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6286": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6286",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6190": {
-        "board": "arrivals",
-        "ident": "AH6190",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6352": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6352",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6191": {
-        "board": "departures",
-        "ident": "AH6191",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6353": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6353",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6192": {
-        "board": "arrivals",
-        "ident": "AH6192",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6354": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6354",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6193": {
-        "board": "departures",
-        "ident": "AH6193",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "AH6355": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6355",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6347": {
-        "board": "arrivals",
-        "ident": "AH6347",
-        "last_seen": 1795908450,
-        "source": "fr24"
+      "AH6580": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6580",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "AH6356": {
-        "board": "departures",
-        "ident": "AH6356",
-        "last_seen": 1795908450,
-        "source": "fr24"
-      },
-      "AH6357": {
-        "board": "arrivals",
-        "ident": "AH6357",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "BEL38K": {
-        "altitude_m": 11582.400000000001,
-        "ident": "BEL38K",
-        "last_seen": 1795924448,
-        "lat": 35.859146,
-        "lon": 6.545162,
+      "KNE663": {
+        "ac_type": null,
+        "altitude_m": 10363.2,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "KNE663",
+        "last_seen": 1795971084,
+        "lat": 36.420364,
+        "lon": 6.491604,
         "on_ground": false,
-        "source": "adsb.lol",
-        "velocity": 238.70201600000001
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "?"
+        ],
+        "speed_kmh": 809.3240000000001,
+        "type_sources": []
       },
-      "KQA112": {
-        "altitude_m": 12192,
-        "country": "Kenya",
-        "ident": "KQA112",
-        "last_seen": 1795924448,
-        "lat": 36.6776,
-        "lon": 6.5961,
+      "LBT180": {
+        "ac_type": "A20N",
+        "altitude_m": 10972.800000000001,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "LBT180",
+        "last_seen": 1795971084,
+        "lat": 36.697723,
+        "lon": 6.767979,
         "on_ground": false,
-        "source": "opensky-live",
-        "velocity": 235.88
+        "origin": null,
+        "reg": "TS-INL",
+        "reg_sources": [
+          "?"
+        ],
+        "sources": [
+          "?"
+        ],
+        "speed_kmh": 793.9524,
+        "type_sources": [
+          "?"
+        ]
       },
-      "QR6503": {
-        "board": "departures",
-        "ident": "QR6503",
-        "last_seen": 1795924448,
-        "source": "fr24"
+      "QR6502": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "QR6502",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
-      "TK8667": {
-        "board": "arrivals",
-        "ident": "TK8667",
-        "last_seen": 1795908450,
-        "source": "fr24"
+      "QR6504": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "QR6504",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       }
     },
-    "ELU": {},
-    "GHA": {},
+    "ELU": {
+      "AH483": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH483",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
+      },
+      "AH6551": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6551",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
+      }
+    },
+    "GHA": {
+      "AH6202": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6202",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
+      },
+      "AH6203": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6203",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
+      },
+      "AH6286": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6286",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
+      },
+      "AH6410": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "AH6410",
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
+        "origin": null,
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "fr24"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
+      }
+    },
     "HRM": {},
     "IAM": {},
     "OGX": {},
     "ORN": {
-      "AF1530": {
-        "board": "arrivals",
-        "ident": "AF1530",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AF1531": {
-        "board": "departures",
-        "ident": "AF1531",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AFR1531": {
-        "dest": "CDG",
-        "first_seen": 1795869230,
-        "ident": "AFR1531",
-        "last_seen": 1795908450,
-        "origin": "ORN",
-        "source": "opensky"
-      },
-      "AH1060": {
-        "board": "departures",
-        "ident": "AH1060",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH1061": {
-        "board": "arrivals",
-        "ident": "AH1061",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH1068": {
-        "board": "departures",
-        "ident": "AH1068",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH1069": {
-        "board": "arrivals",
-        "ident": "AH1069",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH1072": {
-        "board": "departures",
-        "ident": "AH1072",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH1073": {
-        "board": "arrivals",
-        "ident": "AH1073",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH1076": {
-        "board": "departures",
-        "ident": "AH1076",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH1077": {
-        "board": "arrivals",
-        "ident": "AH1077",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH1080": {
-        "board": "departures",
-        "ident": "AH1080",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH1082": {
-        "board": "departures",
-        "ident": "AH1082",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH1084": {
-        "board": "departures",
-        "ident": "AH1084",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH1225": {
-        "board": "arrivals",
-        "ident": "AH1225",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH2016": {
-        "board": "departures",
-        "ident": "AH2016",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH2018": {
-        "board": "departures",
-        "ident": "AH2018",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH2019": {
-        "board": "arrivals",
-        "ident": "AH2019",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH3910": {
-        "board": "departures",
-        "ident": "AH3910",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH3911": {
-        "board": "arrivals",
-        "ident": "AH3911",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH4310": {
-        "board": "departures",
-        "ident": "AH4310",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH6165": {
-        "board": "departures",
-        "ident": "AH6165",
-        "last_seen": 1795908450,
-        "source": "fr24"
-      },
-      "AH6180": {
-        "board": "arrivals",
-        "ident": "AH6180",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH6181": {
-        "board": "departures",
-        "ident": "AH6181",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH6182": {
-        "board": "arrivals",
-        "ident": "AH6182",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH6183": {
-        "board": "departures",
-        "ident": "AH6183",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH6384": {
-        "board": "departures",
-        "ident": "AH6384",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH6391": {
-        "board": "arrivals",
-        "ident": "AH6391",
-        "last_seen": 1795908450,
-        "source": "fr24"
-      },
-      "AH6405": {
-        "board": "arrivals",
-        "ident": "AH6405",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH6780": {
-        "board": "arrivals",
-        "ident": "AH6780",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "DAH1078": {
-        "dest": "LIL",
-        "first_seen": 1795877705,
-        "ident": "DAH1078",
-        "last_seen": 1795908450,
-        "origin": "ORN",
-        "source": "opensky"
-      },
-      "DAH1079": {
-        "dest": "ORN",
-        "first_seen": 1795889754,
-        "ident": "DAH1079",
-        "last_seen": 1795908450,
-        "origin": "LIL",
-        "source": "opensky"
-      },
-      "DAH1084": {
-        "dest": "CDG",
-        "first_seen": 1795879499,
-        "ident": "DAH1084",
-        "last_seen": 1795908450,
-        "origin": "ORN",
-        "source": "opensky"
-      },
-      "DAH1085": {
-        "dest": "ORN",
-        "first_seen": 1795892365,
-        "ident": "DAH1085",
-        "last_seen": 1795908450,
-        "origin": "CDG",
-        "source": "opensky"
-      },
-      "DAH2016": {
-        "dest": "LEAL",
-        "first_seen": 1795875901,
-        "ident": "DAH2016",
-        "last_seen": 1795908450,
-        "origin": "ORN",
-        "source": "opensky"
-      },
-      "DAH2017": {
-        "dest": "ORN",
-        "first_seen": 1795882835,
-        "ident": "DAH2017",
-        "last_seen": 1795908450,
-        "origin": "LEAL",
-        "source": "opensky"
-      },
-      "DAH3025": {
-        "dest": "ORN",
-        "first_seen": 1795872820,
-        "ident": "DAH3025",
-        "last_seen": 1795908450,
-        "origin": "؟",
-        "source": "opensky"
-      },
-      "DAH6184": {
-        "dest": "ORN",
-        "first_seen": 1795893462,
-        "ident": "DAH6184",
-        "last_seen": 1795908450,
-        "origin": "؟",
-        "source": "opensky"
-      },
-      "DAH6390": {
-        "dest": "؟",
-        "first_seen": 1795908065,
-        "ident": "DAH6390",
-        "last_seen": 1795908450,
-        "origin": "ORN",
-        "source": "opensky"
-      },
-      "DTH1515": {
-        "dest": "؟",
-        "first_seen": 1795867470,
-        "ident": "DTH1515",
-        "last_seen": 1795908450,
-        "origin": "ORN",
-        "source": "opensky"
-      },
-      "DTH2353": {
-        "dest": "؟",
-        "first_seen": 1795875068,
-        "ident": "DTH2353",
-        "last_seen": 1795908450,
-        "origin": "ORN",
-        "source": "opensky"
-      },
-      "ITY672": {
-        "altitude_m": 10363.2,
-        "ident": "ITY672",
-        "last_seen": 1795908450,
-        "lat": 35.589838,
-        "lon": 0.090871,
+      "TVF26GZ": {
+        "ac_type": "B738",
+        "altitude_m": 3215.64,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "TVF26GZ",
+        "last_seen": 1795971084,
+        "lat": 35.8836,
+        "lon": 0.0957,
         "on_ground": false,
-        "source": "adsb.lol",
-        "velocity": 241.274236
+        "origin": null,
+        "reg": "F-HUYU",
+        "reg_sources": [
+          "adsb.lol"
+        ],
+        "sources": [
+          "adsb.lol",
+          "opensky-live"
+        ],
+        "speed_kmh": 548.712,
+        "type_sources": [
+          "adsb.lol"
+        ]
       },
-      "ITY675": {
-        "altitude_m": 12496.8,
-        "country": "Italy",
-        "ident": "ITY675",
-        "last_seen": 1795924448,
-        "lat": 35.2779,
-        "lon": -1.2117,
+      "VJH728": {
+        "ac_type": "E35L",
+        "altitude_m": 12192,
+        "arr_sources": [],
+        "arr_time": null,
+        "dep_sources": [],
+        "dep_time": null,
+        "dest": null,
+        "first_seen": null,
+        "ident": "VJH728",
+        "last_seen": 1795971084,
+        "lat": 35.676,
+        "lon": 0.049,
         "on_ground": false,
-        "source": "opensky-live",
-        "velocity": 259.55
-      },
-      "QR6506": {
-        "board": "departures",
-        "ident": "QR6506",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "QR6515": {
-        "board": "departures",
-        "ident": "QR6515",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "TAR709": {
-        "dest": "؟",
-        "first_seen": 1795876166,
-        "ident": "TAR709",
-        "last_seen": 1795908450,
-        "origin": "ORN",
-        "source": "opensky"
-      },
-      "THY3DJ": {
-        "dest": "IST",
-        "first_seen": 1795868932,
-        "ident": "THY3DJ",
-        "last_seen": 1795908450,
-        "origin": "ORN",
-        "source": "opensky"
-      },
-      "TK493": {
-        "board": "arrivals",
-        "ident": "TK493",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "TK494": {
-        "board": "departures",
-        "ident": "TK494",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "TVF37YX": {
-        "dest": "LYS",
-        "first_seen": 1795876715,
-        "ident": "TVF37YX",
-        "last_seen": 1795908450,
-        "origin": "ORN",
-        "source": "opensky"
-      },
-      "TVF49SD": {
-        "dest": "ORN",
-        "first_seen": 1795880461,
-        "ident": "TVF49SD",
-        "last_seen": 1795908450,
-        "origin": "MRS",
-        "source": "opensky"
-      },
-      "TVF81UN": {
-        "dest": "ORY",
-        "first_seen": 1795868445,
-        "ident": "TVF81UN",
-        "last_seen": 1795908450,
-        "origin": "ORN",
-        "source": "opensky"
-      },
-      "TVF83BB": {
-        "dest": "MRS",
-        "first_seen": 1795889060,
-        "ident": "TVF83BB",
-        "last_seen": 1795908450,
-        "origin": "ORN",
-        "source": "opensky"
+        "origin": null,
+        "reg": "D-ATOP",
+        "reg_sources": [
+          "adsb.lol"
+        ],
+        "sources": [
+          "adsb.lol",
+          "opensky-live"
+        ],
+        "speed_kmh": 770.436,
+        "type_sources": [
+          "adsb.lol"
+        ]
       },
       "VLG42AG": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [
+          "opensky"
+        ],
+        "arr_time": 1795932721,
+        "dep_sources": [],
+        "dep_time": null,
         "dest": "ORN",
-        "first_seen": 1795871944,
+        "first_seen": 1795930768,
         "ident": "VLG42AG",
-        "last_seen": 1795908450,
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
         "origin": "LEAL",
-        "source": "opensky"
-      },
-      "VLG47AG": {
-        "dest": "LEAL",
-        "first_seen": 1795878122,
-        "ident": "VLG47AG",
-        "last_seen": 1795908450,
-        "origin": "ORN",
-        "source": "opensky"
-      },
-      "VLG54LX": {
-        "dest": "BCN",
-        "first_seen": 1795900496,
-        "ident": "VLG54LX",
-        "last_seen": 1795908450,
-        "origin": "ORN",
-        "source": "opensky"
-      },
-      "VLG57LX": {
-        "dest": "ORN",
-        "first_seen": 1795893594,
-        "ident": "VLG57LX",
-        "last_seen": 1795908450,
-        "origin": "BCN",
-        "source": "opensky"
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "opensky"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       },
       "VOE7SN": {
+        "ac_type": null,
+        "altitude_m": null,
+        "arr_sources": [
+          "opensky"
+        ],
+        "arr_time": 1795957144,
+        "dep_sources": [],
+        "dep_time": null,
         "dest": "ORN",
-        "first_seen": 1795896362,
+        "first_seen": 1795951914,
         "ident": "VOE7SN",
-        "last_seen": 1795908450,
+        "last_seen": 1795971084,
+        "lat": null,
+        "lon": null,
+        "on_ground": null,
         "origin": "MRS",
-        "source": "opensky"
+        "reg": null,
+        "reg_sources": [],
+        "sources": [
+          "opensky"
+        ],
+        "speed_kmh": null,
+        "type_sources": []
       }
     },
-    "SIF": {
-      "MAI116": {
-        "dest": "؟",
-        "first_seen": 1795887910,
-        "ident": "MAI116",
-        "last_seen": 1795908450,
-        "origin": "SIF",
-        "source": "opensky"
-      }
-    },
+    "SIF": {},
     "TGR": {},
     "TIN": {},
-    "TLM": {
-      "AH1286": {
-        "board": "departures",
-        "ident": "AH1286",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH471": {
-        "board": "arrivals",
-        "ident": "AH471",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH6118": {
-        "board": "arrivals",
-        "ident": "AH6118",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "AH6573": {
-        "board": "departures",
-        "ident": "AH6573",
-        "last_seen": 1795924448,
-        "source": "fr24"
-      },
-      "ITY674": {
-        "altitude_m": 10972.8,
-        "country": "Ireland",
-        "ident": "ITY674",
-        "last_seen": 1795908450,
-        "lat": 35.0619,
-        "lon": -1.3236,
-        "on_ground": false,
-        "source": "opensky-live",
-        "velocity": 247.09
-      },
-      "ITY675": {
-        "altitude_m": 12496.8,
-        "country": "Italy",
-        "ident": "ITY675",
-        "last_seen": 1795924448,
-        "lat": 35.2512,
-        "lon": -1.2596,
-        "on_ground": false,
-        "source": "opensky-live",
-        "velocity": 258.97
-      },
-      "KNE1672": {
-        "altitude_m": 10668,
-        "country": "Saudi Arabia",
-        "ident": "KNE1672",
-        "last_seen": 1795908450,
-        "lat": 34.824,
-        "lon": -2.2325,
-        "on_ground": false,
-        "source": "opensky-live",
-        "velocity": 233.75
-      },
-      "RYR69SM": {
-        "dest": "TLM",
-        "first_seen": 1795877939,
-        "ident": "RYR69SM",
-        "last_seen": 1795908450,
-        "origin": "LFOB",
-        "source": "opensky"
-      }
-    },
+    "TLM": {},
     "TMR": {}
   },
   "alerted": [
@@ -1767,53 +3430,5 @@
     "🛫 رحلة جديدة: DAH6117 إلى عنابة",
     "🛫 رحلة جديدة: DTH2203 من وهران إلى عنابة"
   ],
-  "flights": {
-    "AH1156": {
-      "board": "departures",
-      "ident": "AH1156",
-      "last_seen": 1795826379,
-      "source": "fr24"
-    },
-    "AH6007": {
-      "board": "departures",
-      "ident": "AH6007",
-      "last_seen": 1795826379,
-      "source": "fr24"
-    },
-    "AH6170": {
-      "board": "arrivals",
-      "ident": "AH6170",
-      "last_seen": 1795826379,
-      "source": "fr24"
-    },
-    "AH6171": {
-      "board": "departures",
-      "ident": "AH6171",
-      "last_seen": 1795826379,
-      "source": "fr24"
-    },
-    "AH6421": {
-      "board": "arrivals",
-      "ident": "AH6421",
-      "last_seen": 1795826379,
-      "source": "fr24"
-    },
-    "DAH6117": {
-      "dest": "AAE",
-      "first_seen": 1795796388,
-      "ident": "DAH6117",
-      "last_seen": 1795826379,
-      "origin": "؟",
-      "source": "opensky"
-    },
-    "DTH2203": {
-      "dest": "AAE",
-      "first_seen": 1795795774,
-      "ident": "DTH2203",
-      "last_seen": 1795826379,
-      "origin": "ORN",
-      "source": "opensky"
-    }
-  },
-  "last_run": 1795924448
+  "last_run": 1795971084
 }
