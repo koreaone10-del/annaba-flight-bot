@@ -1,15 +1,13 @@
 name: Algeria airports flight watch
 
 on:
-  schedule:
-    # Every 30 minutes. Billing honesty: GitHub bills Actions per whole
-    # minute per job (1 min minimum). A 5-minute cadence = 288 runs/day =
-    # ~8,640 min/month, far above the 2,000 free minutes. 30 minutes =
-    # 48 runs/day = ~1,440 min/month, inside the free tier.
-    # For 5-minute alerts use the Muse watch or a Cloudflare Worker.
-    # The checker reads settings.json every run — the Telegram menu bot
-    # (bot.py) writes it when a worker changes airports or options.
-    - cron: "*/30 * * * *"
+  # PAUSED 2026-11-30 by the user (stop all flight notifications + save
+  # GitHub Actions minutes and Muse tokens). The automatic 30-minute
+  # schedule is removed; the workflow can still be run manually from
+  # the Actions tab (workflow_dispatch) any time. To resume, restore
+  # the schedule block below:
+  #   schedule:
+  #     - cron: "*/30 * * * *"
   workflow_dispatch:
 
 permissions:
